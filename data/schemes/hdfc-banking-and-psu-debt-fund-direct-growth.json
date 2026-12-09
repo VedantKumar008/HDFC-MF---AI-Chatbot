@@ -3,7 +3,7 @@
   "scheme_name": "HDFC Banking and PSU Debt Fund Direct Growth",
   "fund_name": "HDFC Banking and PSU Debt Fund",
   "groww_url": "https://groww.in/mutual-funds/hdfc-banking-and-psu-debt-fund-direct-growth",
-  "scraped_at": "2026-12-08T14:46:14.396785+00:00",
+  "scraped_at": "2026-12-09T17:09:55.042361+00:00",
   "category": "Debt",
   "sub_category": "Banking and PSU Debt",
   "super_category": "HDFC Banking and PSU Debt Fund",
@@ -11,9 +11,9 @@
   "plan_type": "Direct",
   "description": "The scheme seeks to generate income / capital appreciation through investments in debt and money market instruments consisting predominantly of securities issued by entities such as Scheduled Commercial Banks (SCBs), Public Sector undertakings (PSUs), Public Financial Institutions (PFIs), Municipal Corporations and such other bodies.",
   "fund_objective": "The scheme seeks to generate income / capital appreciation through investments in debt and money market instruments consisting predominantly of securities issued by entities such as Scheduled Commercial Banks (SCBs), Public Sector undertakings (PSUs), Public Financial Institutions (PFIs), Municipal Corporations and such other bodies.",
-  "nav": 25.5787,
-  "nav_date": "07-Dec-2026",
-  "aum": 5055.17,
+  "nav": 25.5942,
+  "nav_date": "08-Dec-2026",
+  "aum": 5077.93,
   "expense_ratio": 0.35,
   "exit_load": "Nil",
   "risk_level": "Moderate",
@@ -103,10 +103,10 @@
       ]
     },
     {
-      "person_name": "Dhruv Muchhal",
-      "education": "Mr. Dhruv has done B.Com, CA and CFA",
-      "experience": "Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells",
-      "date_from": "2023-06-21T18:30:00.000Z",
+      "person_name": "Gopal Agrawal",
+      "education": "Mr.Agrawal is a  B.E and MBM.",
+      "experience": "Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.",
+      "date_from": "2026-08-31T18:30:00.000Z",
       "funds_managed": [
         {
           "scheme_name": "HDFC Flexi Cap Direct Plan Growth",
@@ -204,6 +204,16 @@
           "search_id": "hdfc-large-cap-fund-direct-growth"
         },
         {
+          "scheme_name": "H SIF Hybrid Long Short Fund Direct Growth",
+          "scheme_code": "SIF-194",
+          "search_id": "h-sif-hybrid-long-short-fund-direct-growth"
+        },
+        {
+          "scheme_name": "H SIF Equity Ex Top 100 Long Short Fund Direct Growth",
+          "scheme_code": "SIF-208",
+          "search_id": "h-sif-equity-ex-top-100-long-short-fund-direct-growth"
+        },
+        {
           "scheme_name": "HDFC Credit Risk Fund Direct Growth",
           "scheme_code": "128051",
           "search_id": "hdfc-credit-risk-fund-direct-growth"
@@ -224,6 +234,11 @@
           "search_id": "hdfc-large-mid-cap-fund-direct-growth"
         },
         {
+          "scheme_name": "HDFC Small Cap Fund Direct Growth",
+          "scheme_code": "130503",
+          "search_id": "hdfc-small-cap-fund-direct-growth"
+        },
+        {
           "scheme_name": "HDFC Ultra Short Term Fund Direct Growth",
           "scheme_code": "145034",
           "search_id": "hdfc-ultra-short-term-fund-direct-growth"
@@ -234,14 +249,29 @@
           "search_id": "hdfc-liquid-fund-direct-growth"
         },
         {
-          "scheme_name": "HDFC Overnight Fund Direct Growth",
-          "scheme_code": "119110",
-          "search_id": "hdfc-overnight-fund-direct-growth"
-        },
-        {
           "scheme_name": "HDFC Money Market Fund Direct Growth",
           "scheme_code": "119092",
           "search_id": "hdfc-money-market-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Retirement Fund Equity Plan Direct Growth",
+          "scheme_code": "136094",
+          "search_id": "hdfc-retirement-fund-equity-plan-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Retirement Fund Hybrid Equity Plan Direct Growth",
+          "scheme_code": "136464",
+          "search_id": "hdfc-retirement-fund-hybrid-equity-plan-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Retirement Fund Hybrid Debt Plan Direct Growth",
+          "scheme_code": "136465",
+          "search_id": "hdfc-retirement-fund-hybrid-debt-plan-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Dividend Yield Fund Direct Growth",
+          "scheme_code": "148609",
+          "search_id": "hdfc-dividend-yield-fund-direct-growth"
         },
         {
           "scheme_name": "HDFC Housing Opportunities Fund Direct Growth",
@@ -323,19 +353,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Non Convertible Debenture",
       "rating": null,
-      "corpus_per": 5.35,
+      "corpus_per": 5.33,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Repo",
-      "sector_name": "Unspecified",
-      "nature_name": "CASH",
-      "instrument_name": "Repo",
-      "rating": null,
-      "corpus_per": 4.56,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "BAJAJ HOUSING FINANCE LIMITED 8.10 NCD 08JL27 FVRS1LAC",
@@ -343,9 +363,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Debenture",
       "rating": null,
-      "corpus_per": 2.96,
+      "corpus_per": 2.94,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "REC LIMITED SR 216A 7.55 BD 31MR28 FVRS10LAC",
@@ -353,9 +373,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Debenture",
       "rating": null,
-      "corpus_per": 2.94,
+      "corpus_per": 2.92,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "INDIAN RAILWAY FINANCE CORPORATION LIMITED SR 175 7.57 BD 18AP29 FVRS1LAC",
@@ -363,9 +383,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Non Convertible Debenture",
       "rating": null,
-      "corpus_per": 2.93,
+      "corpus_per": 2.92,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Net Current Assets",
@@ -373,9 +393,9 @@
       "nature_name": "CASH",
       "instrument_name": "Net Current Assets",
       "rating": null,
-      "corpus_per": 2.7,
+      "corpus_per": 2.84,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "HOUSING AND URBAN DEVELOPMENT CORPORATION LIMITED SERIES V 8.41 LOA 15MR29 FVRS10LAC",
@@ -383,9 +403,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Debenture",
       "rating": null,
-      "corpus_per": 2.49,
+      "corpus_per": 2.47,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 23I 7.62 LOA 31JN28 FVRS1LAC",
@@ -393,9 +413,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Debenture",
       "rating": null,
-      "corpus_per": 2.45,
+      "corpus_per": 2.44,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "POWER FINANCE CORPORATION LTD. SR 223 7.64 BD 22FB33 FVRS1LAC",
@@ -403,9 +423,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Debenture",
       "rating": null,
-      "corpus_per": 2.4,
+      "corpus_per": 2.41,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "PUNJAB NATIONAL BANK SR III 7.34 BD 14FB35 FVRS1LAC",
@@ -413,9 +433,19 @@
       "nature_name": "DEBT",
       "instrument_name": "Bonds",
       "rating": null,
-      "corpus_per": 2.33,
+      "corpus_per": 2.35,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Repo",
+      "sector_name": "Unspecified",
+      "nature_name": "CASH",
+      "instrument_name": "Repo",
+      "rating": null,
+      "corpus_per": 2.04,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "LIC HOUSING FINANCE LIMITED TR 434 OP I 7.70 LOA 16MY28 FVRS10LAC",
@@ -423,9 +453,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Debenture",
       "rating": null,
-      "corpus_per": 1.96,
+      "corpus_per": 1.95,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR V 7.83 BD 24NV28 FVRS1LAC",
@@ -433,9 +463,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Debenture",
       "rating": null,
-      "corpus_per": 1.96,
+      "corpus_per": 1.95,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "BAJAJ HOUSING FINANCE LIMITED 8.05 NCD 08MY29 FVRS1LAC",
@@ -445,7 +475,7 @@
       "rating": null,
       "corpus_per": 1.95,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "UNION BANK OF INDIA CD 19JAN27",
@@ -455,7 +485,7 @@
       "rating": null,
       "corpus_per": 1.95,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "UCO BANK CD 15JUN27",
@@ -465,17 +495,17 @@
       "rating": null,
       "corpus_per": 1.7,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "RURAL ELECTRIFICATION CORPORATION LIMITED SR GOI-IV 8.70 BD 28SP28 FVRS10LAC",
-      "sector_name": "Financial",
+      "company_name": "7.71% GOI 18-May-2066",
+      "sector_name": "Entities",
       "nature_name": "DEBT",
-      "instrument_name": "Zero Coupon Bonds",
+      "instrument_name": "GOI Securities",
       "rating": null,
-      "corpus_per": 1.5,
+      "corpus_per": 1.65,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "CENTRAL GOVERNMENT LOAN 30734 GOI 15DC35 6.67 FV RS 100",
@@ -483,9 +513,19 @@
       "nature_name": "DEBT",
       "instrument_name": "GOI Securities",
       "rating": null,
-      "corpus_per": 1.5,
+      "corpus_per": 1.51,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "RURAL ELECTRIFICATION CORPORATION LIMITED SR GOI-IV 8.70 BD 28SP28 FVRS10LAC",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Zero Coupon Bonds",
+      "rating": null,
+      "corpus_per": 1.49,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "NATIONAL HOUSING BANK 7.59 BD 08SP27 FVRS1LAC",
@@ -493,9 +533,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Non Convertible Debenture",
       "rating": null,
-      "corpus_per": 1.48,
+      "corpus_per": 1.47,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "SMFG INDIA CREDIT COMPANY LIMITED SR 109 OP I 8.30 NCD 30JU27 FVRS1LAC",
@@ -503,9 +543,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Non Convertible Debenture",
       "rating": null,
-      "corpus_per": 1.48,
+      "corpus_per": 1.47,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 25E 7.53 BD 24MR28 FVRS1LAC",
@@ -513,19 +553,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Bonds",
       "rating": null,
-      "corpus_per": 1.47,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR VII 7.42 BD 12MR29 FVRS1LAC",
-      "sector_name": "Financial",
-      "nature_name": "DEBT",
-      "instrument_name": "Bonds/NCDs",
-      "rating": null,
       "corpus_per": 1.46,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "HDFC BANK LIMITED SR US002 7.80 NCD 03MY33 FVRS1LAC",
@@ -533,9 +563,19 @@
       "nature_name": "DEBT",
       "instrument_name": "Debenture",
       "rating": null,
-      "corpus_per": 1.44,
+      "corpus_per": 1.45,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR VII 7.42 BD 12MR29 FVRS1LAC",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Bonds/NCDs",
+      "rating": null,
+      "corpus_per": 1.45,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "HOUSING AND URBAN DEVELOPMENT CORPORATION LIMITED SR E 7.29 NCD 12FB35 FVRS1LAC",
@@ -543,9 +583,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Non Convertible Debenture",
       "rating": null,
-      "corpus_per": 1.41,
+      "corpus_per": 1.42,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "SHIVSHAKTI SECURITISATION TRUST SS TRUST PTC 15SEPT25",
@@ -555,7 +595,7 @@
       "rating": null,
       "corpus_per": 1.41,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "POWER GRID CORPORATION OF INDIA LIMITED SR LXXIV 7.70 BD 12OT33 FVRS1LAC",
@@ -565,17 +605,7 @@
       "rating": null,
       "corpus_per": 1.37,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR F24 7.68 BD 30AP29 FVRS1LAC",
-      "sector_name": "Financial",
-      "nature_name": "DEBT",
-      "instrument_name": "Debenture",
-      "rating": null,
-      "corpus_per": 1.17,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "HDFC Bank Ltd SR AA013 Bonds 7.79 24/11/2032",
@@ -583,9 +613,19 @@
       "nature_name": "DEBT",
       "instrument_name": "Bonds",
       "rating": null,
-      "corpus_per": 1.15,
+      "corpus_per": 1.16,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR F24 7.68 BD 30AP29 FVRS1LAC",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Debenture",
+      "rating": null,
+      "corpus_per": 1.16,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "REC LIMITED SR GOI-VII 8.60 BD 08MR29 FVRS10LAC",
@@ -593,29 +633,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Debenture",
       "rating": null,
-      "corpus_per": 1.1,
+      "corpus_per": 1.09,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "GOI Sec 7.18 14/08/2033",
-      "sector_name": "Entities",
-      "nature_name": "DEBT",
-      "instrument_name": "GOI Securities",
-      "rating": null,
-      "corpus_per": 1.07,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "RURAL ELECTRIFICATION CORPORATION LIMITED SERIES 168 8.56 NCD 29NV28 FVRS10LAC",
-      "sector_name": "Financial",
-      "nature_name": "DEBT",
-      "instrument_name": "Debenture",
-      "rating": null,
-      "corpus_per": 1.0,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "REC LIMITED SR GOI-VI 8.80 BD 22JN29 FVRS10LAC",
@@ -625,7 +645,27 @@
       "rating": null,
       "corpus_per": 1.0,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "RURAL ELECTRIFICATION CORPORATION LIMITED SERIES 168 8.56 NCD 29NV28 FVRS10LAC",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Debenture",
+      "rating": null,
+      "corpus_per": 0.99,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "\"NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 27C 8.27 BD 01DC31 FVRS1LAC\"",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Bonds/Debentures",
+      "rating": null,
+      "corpus_per": 0.99,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "National Bank for Agriculture & Rural Development (GoI Serviced) **",
@@ -633,29 +673,19 @@
       "nature_name": "DEBT",
       "instrument_name": "Debenture",
       "rating": null,
-      "corpus_per": 0.99,
+      "corpus_per": 0.98,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR IV 7.79 BD 19AP27 FVRS1LAC",
-      "sector_name": "Financial",
+      "company_name": "STATE DEVELOPMENT LOAN 33844 GUJ 17JN33 7.64 FV RS 100",
+      "sector_name": "Industrials",
       "nature_name": "DEBT",
-      "instrument_name": "Bonds",
-      "rating": null,
-      "corpus_per": 0.99,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "EXPORT IMPORT BANK OF INDIA SR Z01 7.45 BD 12AP28 FVRS1LAC",
-      "sector_name": "Financial",
-      "nature_name": "DEBT",
-      "instrument_name": "Debenture",
+      "instrument_name": "State Development Loan",
       "rating": null,
       "corpus_per": 0.98,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "PIPELINE INFRASTRUCTURE LIMITED SR 3 7.96 NCD 11MR29 FVRS1LAC",
@@ -665,7 +695,47 @@
       "rating": null,
       "corpus_per": 0.98,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "\"LIC HOUSING FINANCE LTD TR 460 8.33 NCD 20FB29 FVRS1LAC\"",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Non Convertible Debenture",
+      "rating": null,
+      "corpus_per": 0.98,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "HDFC BANK LIMITED SR AA010 7.80 NCD 06SP32 FVRS10LAC",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Debenture",
+      "rating": null,
+      "corpus_per": 0.97,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "EXPORT IMPORT BANK OF INDIA SR Z01 7.45 BD 12AP28 FVRS1LAC",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Debenture",
+      "rating": null,
+      "corpus_per": 0.97,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "NATIONAL HOUSING BANK 7.51 BD 04AP31 FVRS1LAC",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Bonds/NCDs",
+      "rating": null,
+      "corpus_per": 0.97,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 25C 7.44 BD 24FB28 FVRS1LAC",
@@ -673,29 +743,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Bonds",
       "rating": null,
-      "corpus_per": 0.98,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "STATE DEVELOPMENT LOAN 33844 GUJ 17JN33 7.64 FV RS 100",
-      "sector_name": "Industrials",
-      "nature_name": "DEBT",
-      "instrument_name": "State Development Loan",
-      "rating": null,
       "corpus_per": 0.97,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR III 7.34 BD 26FB29 FVRS1LAC",
-      "sector_name": "Financial",
-      "nature_name": "DEBT",
-      "instrument_name": "Bonds",
-      "rating": null,
-      "corpus_per": 0.97,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "BANK OF BARODA CD 02FEB27",
@@ -705,7 +755,7 @@
       "rating": null,
       "corpus_per": 0.97,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "STATE DEVELOPMENT LOAN 37421 TN 06MY36 7.73 FV RS 100",
@@ -715,7 +765,7 @@
       "rating": null,
       "corpus_per": 0.97,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "BAJAJ HOUSING FINANCE LIMITED 7.83 NCD 18MY29 FVRS1LAC",
@@ -725,7 +775,7 @@
       "rating": null,
       "corpus_per": 0.97,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "REC LIMITED SR 253 7.38 BD 28FB29 FVRS1LAC",
@@ -735,47 +785,17 @@
       "rating": null,
       "corpus_per": 0.97,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "HDFC BANK LIMITED SR AA010 7.80 NCD 06SP32 FVRS10LAC",
+      "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR III 7.34 BD 26FB29 FVRS1LAC",
       "sector_name": "Financial",
       "nature_name": "DEBT",
-      "instrument_name": "Debenture",
+      "instrument_name": "Bonds",
       "rating": null,
       "corpus_per": 0.96,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "NATIONAL HOUSING BANK 7.51 BD 04AP31 FVRS1LAC",
-      "sector_name": "Financial",
-      "nature_name": "DEBT",
-      "instrument_name": "Bonds/NCDs",
-      "rating": null,
-      "corpus_per": 0.96,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR I 6.66 BD 25OT28 FVRS1LAC",
-      "sector_name": "Financial",
-      "nature_name": "DEBT",
-      "instrument_name": "Non Convertible Debenture",
-      "rating": null,
-      "corpus_per": 0.96,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR II 6.74 BD 10JN29 FVRS1LAC",
-      "sector_name": "Financial",
-      "nature_name": "DEBT",
-      "instrument_name": "Debenture",
-      "rating": null,
-      "corpus_per": 0.96,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "POWER FINANCE CORPORATION LIMITED SR 246B 7.38 BD 15JN32 FVRS1LAC",
@@ -783,9 +803,29 @@
       "nature_name": "DEBT",
       "instrument_name": "Bonds",
       "rating": null,
+      "corpus_per": 0.96,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR I 6.66 BD 25OT28 FVRS1LAC",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Non Convertible Debenture",
+      "rating": null,
       "corpus_per": 0.95,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR II 6.74 BD 10JN29 FVRS1LAC",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Debenture",
+      "rating": null,
+      "corpus_per": 0.95,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "MAHANAGAR TELEPHONE NIGAM LIMITED. SR V/2020 7.05 LOA 110T30 FVRS10LAC",
@@ -795,7 +835,7 @@
       "rating": null,
       "corpus_per": 0.94,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "SIDDHIVINAYAK SECURITISATION TRUST SD TRUST PTC 15SEPT25",
@@ -805,7 +845,17 @@
       "rating": null,
       "corpus_per": 0.94,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "GOVERNMENT OF INDIA 37426 GOI 11MY36 6.94 FV RS 100",
+      "sector_name": "Entities",
+      "nature_name": "DEBT",
+      "instrument_name": "GOI Securities",
+      "rating": null,
+      "corpus_per": 0.86,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "POWER GRID CORPORATION OF INDIA LIMITED SR LXXVII 7.55 BD 23AP34 FVRS1LAC",
@@ -815,7 +865,7 @@
       "rating": null,
       "corpus_per": 0.78,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "MAHANAGAR TELEPHONE NIGAM LIMITED. SR VI-2020 6.85 LOA 20DC30 FVRS10LAC",
@@ -825,7 +875,7 @@
       "rating": null,
       "corpus_per": 0.75,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "RURAL ELECTRIFICATION CORPORATION LIMITED 7.77 SR 220-A BD 31MR28 FVRS1LAC",
@@ -833,9 +883,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Non Convertible Debenture",
       "rating": null,
-      "corpus_per": 0.69,
+      "corpus_per": 0.68,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "STATE BANK OF INDIA SR 2 7.33 BD 20SP39 FVRS1CR",
@@ -845,7 +895,17 @@
       "rating": null,
       "corpus_per": 0.66,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "BANK OF BARODA SR XXV 7.75 BD 21DC33 FVRS1CR",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Bonds",
+      "rating": null,
+      "corpus_per": 0.58,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "STATE DEVELOPMENT LOAN 33845 GUJ 17JN34 7.64 FV RS 100",
@@ -855,17 +915,7 @@
       "rating": null,
       "corpus_per": 0.58,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "BANK OF BARODA SR XXV 7.75 BD 21DC33 FVRS1CR",
-      "sector_name": "Financial",
-      "nature_name": "DEBT",
-      "instrument_name": "Bonds",
-      "rating": null,
-      "corpus_per": 0.57,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "TOYOTA FINANCIAL SERVICES INDIA LIMITED SR S52 7.6950 NCD 13JU28 FVRS1LAC",
@@ -875,7 +925,7 @@
       "rating": null,
       "corpus_per": 0.53,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "INDIAN RAILWAY FINANCE CORPORATION LIMITED SR 192 BD 01DC35 FVRS1LAC",
@@ -885,7 +935,7 @@
       "rating": null,
       "corpus_per": 0.52,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "INDIAN RAILWAY FINANCE CORPORATION LIMITED SERIES 129 8.45 LOA 04DC28 FVRS10LAC",
@@ -893,9 +943,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Debenture",
       "rating": null,
-      "corpus_per": 0.5,
+      "corpus_per": 0.49,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "LIC HOUSING FINANCE LIMITED TRANCHE 382 8.7 LOA 23MR29 FVRS10LAC",
@@ -903,9 +953,19 @@
       "nature_name": "DEBT",
       "instrument_name": "Debenture",
       "rating": null,
-      "corpus_per": 0.5,
+      "corpus_per": 0.49,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "MAHANAGAR TELEPHONE NIGAM LIMITED. SR VIIA 8 LOA 15NV32 FVRS10LAC",
+      "sector_name": "Technology",
+      "nature_name": "DEBT",
+      "instrument_name": "Non Convertible Debenture",
+      "rating": null,
+      "corpus_per": 0.49,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "POWER FINANCE CORPORATION LTD. SR BS225B STRPP 2 7.82 BD 13MR31 FVRS1LAC",
@@ -915,7 +975,17 @@
       "rating": null,
       "corpus_per": 0.49,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "HDFC BANK LIMITED SR AB002 7.97 NCD 17FB33 FVRS1LAC",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Debenture",
+      "rating": null,
+      "corpus_per": 0.49,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 24C 7.83 BD 30DC26 FVRS1LAC",
@@ -925,7 +995,7 @@
       "rating": null,
       "corpus_per": 0.49,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "STATE DEVELOPMENT LOAN 33876 GUJ 24JN33 7.63 FV RS 100",
@@ -935,7 +1005,7 @@
       "rating": null,
       "corpus_per": 0.49,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "PIPELINE INFRASTRUCTURE LIMITED SR 1 7.96 NCD 11MR27 FVRS1LAC",
@@ -945,17 +1015,7 @@
       "rating": null,
       "corpus_per": 0.49,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 25B 7.64 BD 06DC29 FVRS1LAC",
-      "sector_name": "Financial",
-      "nature_name": "DEBT",
-      "instrument_name": "Bonds",
-      "rating": null,
-      "corpus_per": 0.49,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR V 7.51 BD 12JU28 FVRS1LAC",
@@ -965,27 +1025,7 @@
       "rating": null,
       "corpus_per": 0.49,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 25G 7.48 BD 15SP28 FVRS1LAC",
-      "sector_name": "Financial",
-      "nature_name": "DEBT",
-      "instrument_name": "Bonds",
-      "rating": null,
-      "corpus_per": 0.49,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "POONAWALLA FINCORP LIMITED SR A2 7.70 NCD 21AP28 FVRS1LAC",
-      "sector_name": "Financial",
-      "nature_name": "DEBT",
-      "instrument_name": "Non Convertible Debenture",
-      "rating": null,
-      "corpus_per": 0.49,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "KOTAK MAHINDRA BANK LIMITED CD 08JAN27",
@@ -995,7 +1035,27 @@
       "rating": null,
       "corpus_per": 0.49,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Union Bank of India (10/02/2027) #",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Certificate of Deposit",
+      "rating": null,
+      "corpus_per": 0.49,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "\"SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR VIII 8.17 BD 06NV31 FVRS1LAC\"",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Bonds/Debentures",
+      "rating": null,
+      "corpus_per": 0.49,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR PC1POB1 7.43 LOA 31JN30 FVRS10LAC",
@@ -1005,17 +1065,7 @@
       "rating": null,
       "corpus_per": 0.48,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "MAHANAGAR TELEPHONE NIGAM LIMITED. SR VIIA 8 LOA 15NV32 FVRS10LAC",
-      "sector_name": "Technology",
-      "nature_name": "DEBT",
-      "instrument_name": "Non Convertible Debenture",
-      "rating": null,
-      "corpus_per": 0.48,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "HDFC BANK LIMITED SR 2 7.86 BD 02DC32 FVRS1CR",
@@ -1025,17 +1075,27 @@
       "rating": null,
       "corpus_per": 0.48,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "HDFC BANK LIMITED SR AB002 7.97 NCD 17FB33 FVRS1LAC",
+      "company_name": "REC LIMITED SR 233 7.53 BD 31MY34 FVRS1LAC",
       "sector_name": "Financial",
       "nature_name": "DEBT",
-      "instrument_name": "Debenture",
+      "instrument_name": "Bonds",
       "rating": null,
       "corpus_per": 0.48,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 25B 7.64 BD 06DC29 FVRS1LAC",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Bonds",
+      "rating": null,
+      "corpus_per": 0.48,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "INDIAN OIL CORPORATION LIMITED SR XXVII 7.25 NCD 06JN30 FVRS1LAC",
@@ -1045,7 +1105,7 @@
       "rating": null,
       "corpus_per": 0.48,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "NATIONAL HOUSING BANK 7.35 BD 02JN32 FVRS1LAC",
@@ -1055,7 +1115,27 @@
       "rating": null,
       "corpus_per": 0.48,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 25G 7.48 BD 15SP28 FVRS1LAC",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Bonds",
+      "rating": null,
+      "corpus_per": 0.48,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "POONAWALLA FINCORP LIMITED SR A2 7.70 NCD 21AP28 FVRS1LAC",
+      "sector_name": "Financial",
+      "nature_name": "DEBT",
+      "instrument_name": "Non Convertible Debenture",
+      "rating": null,
+      "corpus_per": 0.48,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR IV 7.04 BD 09FB29 FVRS1LAC",
@@ -1065,7 +1145,7 @@
       "rating": null,
       "corpus_per": 0.48,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT SR 26D 7.01 BD 16MR29 FVRS1LAC",
@@ -1075,17 +1155,7 @@
       "rating": null,
       "corpus_per": 0.48,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Union Bank of India (10/02/2027) #",
-      "sector_name": "Financial",
-      "nature_name": "DEBT",
-      "instrument_name": "Certificate of Deposit",
-      "rating": null,
-      "corpus_per": 0.48,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Union Bank of India CD  12/03/2027",
@@ -1095,7 +1165,7 @@
       "rating": null,
       "corpus_per": 0.48,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "REC LIMITED SR 201B 6.90 BD 31MR31 FVRS10LAC",
@@ -1105,7 +1175,7 @@
       "rating": null,
       "corpus_per": 0.47,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "STATE BANK OF INDIA SR I 6.80 BD 21AG35 FVRS10LAC",
@@ -1115,17 +1185,7 @@
       "rating": null,
       "corpus_per": 0.47,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "REC LIMITED SR 233 7.53 BD 31MY34 FVRS1LAC",
-      "sector_name": "Financial",
-      "nature_name": "DEBT",
-      "instrument_name": "Bonds",
-      "rating": null,
-      "corpus_per": 0.47,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "ALTIUS TELECOM INFRASTRUCTURE TRUST 7.45 NCD 20AP35 FVRS1LAC",
@@ -1135,7 +1195,7 @@
       "rating": null,
       "corpus_per": 0.47,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "STATE DEVELOPMENT LOAN 33877 GUJ 24JN34 7.63 FV RS 100",
@@ -1145,7 +1205,7 @@
       "rating": null,
       "corpus_per": 0.39,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "SMALL INDUSTRIES DEVELOPMENT BANK OF INDIA SR V 7.22 BD 10AP29 FVRS1LAC",
@@ -1153,19 +1213,9 @@
       "nature_name": "DEBT",
       "instrument_name": "Debenture",
       "rating": null,
-      "corpus_per": 0.39,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "GOVERNMENT OF INDIA 37426 GOI 11MY36 6.94 FV RS 100",
-      "sector_name": "Entities",
-      "nature_name": "DEBT",
-      "instrument_name": "GOI Securities",
-      "rating": null,
       "corpus_per": 0.38,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Others Class A2 AIF",
@@ -1175,7 +1225,7 @@
       "rating": null,
       "corpus_per": 0.37,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "BAJAJ FINANCE LIMITED 7.57 NCD 03AP30 FVRS1LAC",
@@ -1185,7 +1235,7 @@
       "rating": null,
       "corpus_per": 0.29,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "STATE DEVELOPMENT LOAN 37672 TN 15JL34 7.39 FV RS 100",
@@ -1195,7 +1245,7 @@
       "rating": null,
       "corpus_per": 0.29,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "GOVERNMENT OF INDIA 34238 GOI 22AP64 7.34 FV RS 100",
@@ -1205,7 +1255,17 @@
       "rating": null,
       "corpus_per": 0.22,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "STATE DEVELOPMENT LOAN 36558 MP 01OT45 7.48 FV RS 100",
+      "sector_name": "Unspecified",
+      "nature_name": "DEBT",
+      "instrument_name": "State Development Loan",
+      "rating": null,
+      "corpus_per": 0.19,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "STATE DEVELOPMENT LOAN 36634 MH 23OT36 7.2 FV RS 100",
@@ -1215,7 +1275,7 @@
       "rating": null,
       "corpus_per": 0.19,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "STATE DEVELOPMENT LOAN 37119 BH 25FB41 7.72 FV RS 100",
@@ -1225,17 +1285,7 @@
       "rating": null,
       "corpus_per": 0.19,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "STATE DEVELOPMENT LOAN 36558 MP 01OT45 7.48 FV RS 100",
-      "sector_name": "Unspecified",
-      "nature_name": "DEBT",
-      "instrument_name": "State Development Loan",
-      "rating": null,
-      "corpus_per": 0.18,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "STATE DEVELOPMENT LOAN 37493 GUJ 10JU37 7.63 FV RS 100",
@@ -1245,7 +1295,7 @@
       "rating": null,
       "corpus_per": 0.17,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "STATE DEVELOPMENT LOAN 36381 AP 03SP33 7.48 FV RS 100",
@@ -1255,7 +1305,7 @@
       "rating": null,
       "corpus_per": 0.15,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "STATE DEVELOPMENT LOAN 36382 AP 03SP34 7.48 FV RS 100",
@@ -1265,7 +1315,7 @@
       "rating": null,
       "corpus_per": 0.11,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "INDIAN RAILWAY FINANCE CORPORATION LIMITED SERIES 136 7.95 LOA 12JU29 FVRS10LAC",
@@ -1275,7 +1325,7 @@
       "rating": null,
       "corpus_per": 0.1,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "STATE DEVELOPMENT LOAN 33896 MH 31JN35 7.63 FV RS 100",
@@ -1285,7 +1335,17 @@
       "rating": null,
       "corpus_per": 0.1,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "STATE DEVELOPMENT LOAN 37125 HAR 25FB41 7.67 FV RS 100",
+      "sector_name": "Unspecified",
+      "nature_name": "DEBT",
+      "instrument_name": "State Development Loan",
+      "rating": null,
+      "corpus_per": 0.1,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "BAJAJ FINANCE LIMITED 7.55 NCD 03AP35 FVRS1LAC",
@@ -1295,17 +1355,7 @@
       "rating": null,
       "corpus_per": 0.09,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "STATE DEVELOPMENT LOAN 37125 HAR 25FB41 7.67 FV RS 100",
-      "sector_name": "Unspecified",
-      "nature_name": "DEBT",
-      "instrument_name": "State Development Loan",
-      "rating": null,
-      "corpus_per": 0.09,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "STATE DEVELOPMENT LOAN 36527 GUJ 24SP32 7.07 FV RS 100",
@@ -1315,7 +1365,7 @@
       "rating": null,
       "corpus_per": 0.07,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "STATE DEVELOPMENT LOAN 36071 HAR 11JU39 7.03 FV RS 100",
@@ -1325,26 +1375,26 @@
       "rating": null,
       "corpus_per": 0.01,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     }
   ],
   "asset_allocation": {
     "by_sector": [
       {
         "name": "Financial",
-        "percentage": 75.42
+        "percentage": 76.69
       },
       {
         "name": "Unspecified",
-        "percentage": 12.0
-      },
-      {
-        "name": "Industrials",
-        "percentage": 4.14
+        "percentage": 9.64
       },
       {
         "name": "Entities",
-        "percentage": 3.17
+        "percentage": 4.24
+      },
+      {
+        "name": "Industrials",
+        "percentage": 4.15
       },
       {
         "name": "Energy & Utilities",
@@ -1352,7 +1402,7 @@
       },
       {
         "name": "Technology",
-        "percentage": 2.17
+        "percentage": 2.18
       },
       {
         "name": "Real Estate",
@@ -1362,41 +1412,37 @@
     "by_nature": [
       {
         "name": "DEBT",
-        "percentage": 92.74
+        "percentage": 95.12
       },
       {
         "name": "CASH",
-        "percentage": 7.26
+        "percentage": 4.88
       }
     ],
     "by_instrument": [
       {
         "name": "Debenture",
-        "percentage": 33.71
+        "percentage": 33.57
       },
       {
         "name": "Non Convertible Debenture",
-        "percentage": 19.96
+        "percentage": 20.88
       },
       {
         "name": "Bonds",
-        "percentage": 17.09
+        "percentage": 16.11
       },
       {
         "name": "Certificate of Deposit",
-        "percentage": 6.07
+        "percentage": 6.08
       },
       {
         "name": "State Development Loan",
-        "percentage": 4.95
-      },
-      {
-        "name": "Repo",
-        "percentage": 4.56
+        "percentage": 4.98
       },
       {
         "name": "GOI Securities",
-        "percentage": 3.17
+        "percentage": 4.24
       },
       {
         "name": "Bonds/NCDs",
@@ -1404,15 +1450,23 @@
       },
       {
         "name": "Net Current Assets",
-        "percentage": 2.7
+        "percentage": 2.84
       },
       {
         "name": "Securitised Debt",
         "percentage": 2.35
       },
       {
+        "name": "Repo",
+        "percentage": 2.04
+      },
+      {
         "name": "Zero Coupon Bonds",
-        "percentage": 1.5
+        "percentage": 1.49
+      },
+      {
+        "name": "Bonds/Debentures",
+        "percentage": 1.48
       },
       {
         "name": "Additional Tier 2 Bond",
@@ -1433,19 +1487,19 @@
   "historical_returns": {
     "simple_return": {
       "scheme_code": "128629",
-      "return1d": 0.11,
-      "return1w": 0.1,
-      "return1m": 0.1,
-      "return3m": 0.18,
-      "return6m": 2.2,
-      "return9m": 2.91,
-      "return1y": 3.66,
-      "return2y": 12.17,
-      "return3y": 21.76,
-      "return4y": 30.35,
-      "return5y": 34.8,
-      "return7y": 56.54,
-      "return10y": 95.98,
+      "return1d": 0.06,
+      "return1w": 0.18,
+      "return1m": 0.16,
+      "return3m": 0.22,
+      "return6m": 2.07,
+      "return9m": 2.98,
+      "return1y": 3.74,
+      "return2y": 12.24,
+      "return3y": 21.84,
+      "return4y": 30.4,
+      "return5y": 34.82,
+      "return7y": 56.64,
+      "return10y": 96.61,
       "return_default": null,
       "mean_return": null,
       "sharpe_ratio": null,
@@ -1453,14 +1507,14 @@
       "standard_deviation": null,
       "risk_rating": null,
       "risk": null,
-      "return_since_created": 155.79,
-      "cat_return3m": 0.7,
-      "cat_return6m": 2.7,
-      "cat_return1y": 4.41,
-      "cat_return3y": 149.91,
-      "cat_return5y": 35.9,
-      "cat_return10y": 91.32,
-      "cat_return_since_launch": 1257.32,
+      "return_since_created": 155.94,
+      "cat_return3m": 0.72,
+      "cat_return6m": 2.56,
+      "cat_return1y": 4.47,
+      "cat_return3y": 149.95,
+      "cat_return5y": 35.89,
+      "cat_return10y": 91.57,
+      "cat_return_since_launch": 1257.52,
       "rank3m": null,
       "rank6m": null,
       "rank1yr": null,
@@ -1495,16 +1549,16 @@
       "return1d": null,
       "return1w": null,
       "return1m": null,
-      "return3m": 4.61,
-      "return6m": 2.11,
-      "return9m": 3.87,
-      "return1y": 3.95,
-      "return2y": 4.66,
-      "return3y": 5.66,
-      "return4y": 6.19,
-      "return5y": 6.35,
+      "return3m": 5.11,
+      "return6m": 2.36,
+      "return9m": 4.02,
+      "return1y": 4.06,
+      "return2y": 4.71,
+      "return3y": 5.69,
+      "return4y": 6.21,
+      "return5y": 6.36,
       "return7y": null,
-      "return10y": 6.69,
+      "return10y": 6.7,
       "return_default": null,
       "mean_return": null,
       "sharpe_ratio": null,
@@ -1552,19 +1606,19 @@
     "return_stats": [
       {
         "scheme_code": "128629",
-        "return1d": 0.11,
-        "return1w": 0.1,
-        "return1m": 0.1,
-        "return3m": 0.18,
-        "return6m": 2.2,
-        "return9m": 2.91,
-        "return1y": 3.64,
-        "return2y": 5.9,
-        "return3y": 6.78,
-        "return4y": 6.85,
+        "return1d": 0.06,
+        "return1w": 0.18,
+        "return1m": 0.16,
+        "return3m": 0.22,
+        "return6m": 2.07,
+        "return9m": 2.98,
+        "return1y": 3.74,
+        "return2y": 5.93,
+        "return3y": 6.8,
+        "return4y": 6.86,
         "return5y": 6.15,
-        "return7y": 6.6,
-        "return10y": 6.96,
+        "return7y": 6.61,
+        "return10y": 6.99,
         "return_default": 8.96,
         "mean_return": 6.62,
         "sharpe_ratio": 0.61,
@@ -1580,7 +1634,7 @@
         "cat_return5y": 6.13,
         "cat_return10y": 6.72,
         "cat_return_since_launch": 7.58,
-        "rank3m": 19,
+        "rank3m": 18,
         "rank6m": 19,
         "rank1yr": 17,
         "rank3yr": 14,
@@ -1600,21 +1654,21 @@
         "sortino_ratio": 0.99,
         "information_ratio": null,
         "plan_id": null,
-        "vro_return_ytd": 3.65,
-        "vro_return9m": 2.91,
-        "vro_return2y": 5.9,
-        "vro_return4y": 6.85,
+        "vro_return_ytd": 3.72,
+        "vro_return9m": 2.98,
+        "vro_return2y": 5.93,
+        "vro_return4y": 6.86,
         "vro_return_date": null,
         "vro_modified_ts": null,
         "vro_row_number": null,
-        "aum": 5055.17
+        "aum": 5077.93
       }
     ],
     "stats": [
       {
         "type": "FUND_RETURN",
-        "stat_1y": 3.64,
-        "stat_3y": 6.78,
+        "stat_1y": 3.74,
+        "stat_3y": 6.8,
         "stat_5y": 6.15,
         "stat_all": 8.96,
         "title": "Fund Returns"
@@ -1638,6 +1692,27 @@
     ],
     "portfolio_turnover": null,
     "historic_fund_expense": [
+      {
+        "expense_ratio": 0.35,
+        "base_expense_ratio": 0.3,
+        "as_on_date": "2026-12-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.35,
+        "base_expense_ratio": 0.3,
+        "as_on_date": "2026-12-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.35,
+        "base_expense_ratio": 0.3,
+        "as_on_date": "2026-12-05T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
       {
         "expense_ratio": 0.35,
         "base_expense_ratio": 0.3,
@@ -1698,27 +1773,6 @@
         "expense_ratio": 0.35,
         "base_expense_ratio": 0.3,
         "as_on_date": "2026-11-26T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.35,
-        "base_expense_ratio": 0.3,
-        "as_on_date": "2026-11-25T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.35,
-        "base_expense_ratio": 0.3,
-        "as_on_date": "2026-11-24T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.35,
-        "base_expense_ratio": 0.3,
-        "as_on_date": "2026-11-23T00:00:00",
         "frequency": null,
         "turn_over_ratio": null
       }
@@ -1782,10 +1836,10 @@
     "about": "",
     "investment_objective": "The scheme seeks to generate income / capital appreciation through investments in debt and money market instruments consisting predominantly of securities issued by entities such as Scheduled Commercial Banks (SCBs), Public Sector undertakings (PSUs), Public Financial Institutions (PFIs), Municipal Corporations and such other bodies. ;",
     "fund_house_section": "",
-    "fund_management_section": "AB Anil Bamboli Mar 2014 - Present View details Education Mr. Bamboli is a CFA from Association for Investment Management and Research, U.S.A, Masters in Management Studies (Finance) and a Graduate in Cost and Works Accountant from ICWAI. Experience Prior to joining HDFC AMC he has worked with SBI Fund Management for 11 years. Also manages these schemes HDFC Floating Interest Rates Fund Direct Plan Growth HDFC Gilt Fund Direct Growth HDFC Balanced Advantage Fund Direct Growth HDFC Dynamic Term Fund Direct Plan Growth HDFC Medium Term Fund Direct Growth HDFC Equity Savings Direct Plan Growth HDFC Multi Asset Allocation Fund Direct Growth HDFC Short Term Fund Direct Plan Growth H SIF Hybrid Long Short Fund Direct Growth HDFC Banking and PSU Debt Fund Direct Growth HDFC Arbitrage Fund Direct Growth HDFC Income Plus Arbitrage Active FoF Direct Growth HDFC Ultra Short Term Fund Direct Growth HDFC Multi Asset Active FoF Direct Growth HDFC Children's Fund Direct Plan DM Dhruv Muchhal Jun 2023 - Present View details Education Mr. Dhruv has done B.Com, CA and CFA Experience Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells Also manages these schemes HDFC Flexi Cap Direct Plan Growth HDFC Value Fund Direct Plan Growth HDFC Ultra Short to Short Term Fund Direct Growth HDFC Focused Fund Direct Growth HDFC Floating Interest Rates Fund Direct Plan Growth HDFC Balanced Advantage Fund Direct Growth HDFC Dynamic Term Fund Direct Plan Growth HDFC Medium Term Fund Direct Growth HDFC Medium to Long Term Fund Direct Growth HDFC Infrastructure Fund Direct Growth HDFC Corporate Bond Fund Direct Plan Growth HDFC Conservative Hybrid Fund Direct Growth HDFC Mid Cap Fund Direct Growth HDFC Equity Savings Direct Plan Growth HDFC Multi Asset Allocation Fund Direct Growth HDFC Aggressive Hybrid Fund Direct Plan Growth HDFC Short Term Fund Direct Plan Growth HDFC ELSS Tax Saver Fund Direct Plan Growth HDFC Large Cap Fund Direct Growth HDFC Credit Risk Fund Direct Growth HDFC Banking and PSU Debt Fund Direct Growth HDFC Arbitrage Fund Direct Growth HDFC Large & Mid Cap Fund Direct Growth HDFC Ultra Short Term Fund Direct Growth HDFC Liquid Direct Plan Growth HDFC Overnight Fund Direct Growth HDFC Money Market Fund Direct Growth HDFC Housing Opportunities Fund Direct Growth HDFC Banking & Financial Services Fund Direct Growth HDFC Multi Cap Fund Direct Growth HDFC Business Cycle Fund Direct Growth HDFC Long Term Fund Direct Growth HDFC MNC Fund Direct Growth HDFC Defence Fund Direct Growth HDFC Consumption Fund Direct Growth HDFC Transportation and Logistics Fund Direct Growth HDFC Technology Fund Direct Growth HDFC Pharma And Healthcare Fund Direct Growth HDFC Manufacturing Fund Direct Growth HDFC Children's Fund Direct Plan HDFC Innovation Fund Direct Growth",
+    "fund_management_section": "AB Anil Bamboli Mar 2014 - Present View details Education Mr. Bamboli is a CFA from Association for Investment Management and Research, U.S.A, Masters in Management Studies (Finance) and a Graduate in Cost and Works Accountant from ICWAI. Experience Prior to joining HDFC AMC he has worked with SBI Fund Management for 11 years. Also manages these schemes HDFC Floating Interest Rates Fund Direct Plan Growth HDFC Gilt Fund Direct Growth HDFC Balanced Advantage Fund Direct Growth HDFC Dynamic Term Fund Direct Plan Growth HDFC Medium Term Fund Direct Growth HDFC Equity Savings Direct Plan Growth HDFC Multi Asset Allocation Fund Direct Growth HDFC Short Term Fund Direct Plan Growth H SIF Hybrid Long Short Fund Direct Growth HDFC Banking and PSU Debt Fund Direct Growth HDFC Arbitrage Fund Direct Growth HDFC Income Plus Arbitrage Active FoF Direct Growth HDFC Ultra Short Term Fund Direct Growth HDFC Multi Asset Active FoF Direct Growth HDFC Children's Fund Direct Plan GA Gopal Agrawal Sep 2026 - Present View details Education Mr.Agrawal is a B.E and MBM. Experience Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL. Also manages these schemes HDFC Flexi Cap Direct Plan Growth HDFC Value Fund Direct Plan Growth HDFC Ultra Short to Short Term Fund Direct Growth HDFC Focused Fund Direct Growth HDFC Floating Interest Rates Fund Direct Plan Growth HDFC Balanced Advantage Fund Direct Growth HDFC Dynamic Term Fund Direct Plan Growth HDFC Medium Term Fund Direct Growth HDFC Medium to Long Term Fund Direct Growth HDFC Infrastructure Fund Direct Growth HDFC Corporate Bond Fund Direct Plan Growth HDFC Conservative Hybrid Fund Direct Growth HDFC Mid Cap Fund Direct Growth HDFC Equity Savings Direct Plan Growth HDFC Multi Asset Allocation Fund Direct Growth HDFC Aggressive Hybrid Fund Direct Plan Growth HDFC Short Term Fund Direct Plan Growth HDFC ELSS Tax Saver Fund Direct Plan Growth HDFC Large Cap Fund Direct Growth H SIF Hybrid Long Short Fund Direct Growth H SIF Equity Ex Top 100 Long Short Fund Direct Growth HDFC Credit Risk Fund Direct Growth HDFC Banking and PSU Debt Fund Direct Growth HDFC Arbitrage Fund Direct Growth HDFC Large & Mid Cap Fund Direct Growth HDFC Small Cap Fund Direct Growth HDFC Ultra Short Term Fund Direct Growth HDFC Liquid Direct Plan Growth HDFC Money Market Fund Direct Growth HDFC Retirement Fund Equity Plan Direct Growth HDFC Retirement Fund Hybrid Equity Plan Direct Growth HDFC Retirement Fund Hybrid Debt Plan Direct Growth HDFC Dividend Yield Fund Direct Growth HDFC Housing Opportunities Fund Direct Growth HDFC Banking & Financial Services Fund Direct Growth HDFC Multi Cap Fund Direct Growth HDFC Business Cycle Fund Direct Growth HDFC Long Term Fund Direct Growth HDFC MNC Fund Direct Growth HDFC Defence Fund Direct Growth HDFC Consumption Fund Direct Growth HDFC Transportation and Logistics Fund Direct Growth HDFC Technology Fund Direct Growth HDFC Pharma And Healthcare Fund Direct Growth HDFC Manufacturing Fund Direct Growth HDFC Children's Fund Direct Plan HDFC Innovation Fund Direct Growth",
     "minimum_investments_section": "Min. for 1st investment ₹100 Min. for 2nd investment ₹100 Min. for SIP ₹100",
     "returns_and_rankings_section": "",
-    "meta_description": "HDFC Banking and PSU Debt Fund Direct Growth is Banking and PSU Debt Debt mutual fund with risk-reward rating of 3/10. It has track record of 12 years, with three year return of 6.78. Risk is Moderate",
+    "meta_description": "HDFC Banking and PSU Debt Fund Direct Growth is Banking and PSU Debt Debt mutual fund with risk-reward rating of 3/10. It has track record of 12 years, with three year return of 6.8. Risk is Moderate",
     "category_helper_text": "Invest in Government securities (80%+)",
     "blocked_reason": null,
     "brochure_link": null,
@@ -1815,7 +1869,7 @@
     "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
     "phone": "022 – 66316333",
     "aum": 933671.13933074,
-    "launch_date": "1999-12-09T18:30:00.735Z",
+    "launch_date": "1999-12-09T18:30:00.394Z",
     "email": "shareholders.relations@hdfcfund.com",
     "rank": "2",
     "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of ₹2,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -1900,6 +1954,27 @@
       "tags": null
     },
     "historic_fund_expense": [
+      {
+        "expense_ratio": 0.35,
+        "base_expense_ratio": 0.3,
+        "as_on_date": "2026-12-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.35,
+        "base_expense_ratio": 0.3,
+        "as_on_date": "2026-12-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.35,
+        "base_expense_ratio": 0.3,
+        "as_on_date": "2026-12-05T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
       {
         "expense_ratio": 0.35,
         "base_expense_ratio": 0.3,
@@ -2046,27 +2121,6 @@
         "as_on_date": "2026-11-14T00:00:00",
         "frequency": null,
         "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.35,
-        "base_expense_ratio": 0.3,
-        "as_on_date": "2026-11-13T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.35,
-        "base_expense_ratio": 0.3,
-        "as_on_date": "2026-11-12T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.35,
-        "base_expense_ratio": 0.3,
-        "as_on_date": "2026-11-11T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
       }
     ],
     "fund_news": null,
@@ -2080,12 +2134,12 @@
         "sub_sub_category": "",
         "aum": 1466.28,
         "mean_return": 7.2,
-        "return3y": 7.41,
-        "return1y": 5.83,
-        "return5y": 7.86,
-        "return1m": 0.54,
+        "return3y": 7.42,
+        "return1y": 5.89,
+        "return5y": 7.85,
+        "return1m": 0.56,
         "return3m": 1.28,
-        "return6m": 3.52,
+        "return6m": 3.41,
         "return_since_created": 7.16,
         "min_investment": 500,
         "groww_rating": 5,
@@ -2108,7 +2162,7 @@
         "logo_url": "https://assets-netstorage.groww.in/mf-assets/logos/uti_groww.png",
         "groww_scheme_code": "INF789F015Z6",
         "expense_ratio": "0.23",
-        "base_expense_ratio": "0.2",
+        "base_expense_ratio": "0.16",
         "swp_frequencies": null,
         "tag": null,
         "sub_tag": null,
@@ -2125,12 +2179,12 @@
         "sub_sub_category": "",
         "aum": 566.71,
         "mean_return": 7.08,
-        "return3y": 7.31,
-        "return1y": 5.44,
-        "return5y": 6.46,
-        "return1m": 0.44,
-        "return3m": 0.79,
-        "return6m": 2.91,
+        "return3y": 7.33,
+        "return1y": 5.43,
+        "return5y": 6.45,
+        "return1m": 0.46,
+        "return3m": 0.78,
+        "return6m": 2.81,
         "return_since_created": 7.7,
         "min_investment": 5000,
         "groww_rating": 5,
@@ -2170,12 +2224,12 @@
         "sub_sub_category": "",
         "aum": 1606.98,
         "mean_return": 6.88,
-        "return3y": 7.07,
-        "return1y": 4.27,
+        "return3y": 7.09,
+        "return1y": 4.39,
         "return5y": 6.29,
-        "return1m": 0.18,
-        "return3m": 0.52,
-        "return6m": 2.67,
+        "return1m": 0.24,
+        "return3m": 0.56,
+        "return6m": 2.52,
         "return_since_created": 7.27,
         "min_investment": 5000,
         "groww_rating": 4,
@@ -2215,12 +2269,12 @@
         "sub_sub_category": "",
         "aum": 11839.88,
         "mean_return": 6.8,
-        "return3y": 6.98,
-        "return1y": 5.09,
+        "return3y": 6.99,
+        "return1y": 5.19,
         "return5y": 6.29,
-        "return1m": 0.29,
-        "return3m": 0.71,
-        "return6m": 2.95,
+        "return1m": 0.34,
+        "return3m": 0.75,
+        "return6m": 2.77,
         "return_since_created": 7.59,
         "min_investment": 1000,
         "groww_rating": 4,
@@ -2260,12 +2314,12 @@
         "sub_sub_category": "",
         "aum": 8374.22,
         "mean_return": 6.74,
-        "return3y": 6.94,
-        "return1y": 4.32,
-        "return5y": 6.53,
-        "return1m": 0.11,
-        "return3m": 0.35,
-        "return6m": 2.49,
+        "return3y": 6.95,
+        "return1y": 4.37,
+        "return5y": 6.52,
+        "return1m": 0.15,
+        "return3m": 0.38,
+        "return6m": 2.34,
         "return_since_created": 7.91,
         "min_investment": 500,
         "groww_rating": 4,

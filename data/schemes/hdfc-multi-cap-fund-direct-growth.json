@@ -3,7 +3,7 @@
   "scheme_name": "HDFC Multi Cap Fund Direct Growth",
   "fund_name": "HDFC Multi Cap Fund",
   "groww_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth",
-  "scraped_at": "2026-12-08T14:45:49.144688+00:00",
+  "scraped_at": "2026-12-09T17:09:29.508284+00:00",
   "category": "Equity",
   "sub_category": "Multi Cap",
   "super_category": "HDFC Multi Cap Fund",
@@ -11,8 +11,8 @@
   "plan_type": "Direct",
   "description": "The scheme seeks to generate long term capital appreciation by investing in equity and equity related securities of large cap, mid cap and small cap companies.",
   "fund_objective": "The scheme seeks to generate long term capital appreciation by investing in equity and equity related securities of large cap, mid cap and small cap companies.",
-  "nav": 20.436,
-  "nav_date": "07-Dec-2026",
+  "nav": 20.492,
+  "nav_date": "08-Dec-2026",
   "aum": 19080.08,
   "expense_ratio": 0.94,
   "exit_load": "Exit load of 1% if redeemed within 1 year.",
@@ -38,10 +38,10 @@
       ]
     },
     {
-      "person_name": "Dhruv Muchhal",
-      "education": "Mr. Dhruv has done B.Com, CA and CFA",
-      "experience": "Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells",
-      "date_from": "2023-06-21T18:30:00.000Z",
+      "person_name": "Gopal Agrawal",
+      "education": "Mr.Agrawal is a  B.E and MBM.",
+      "experience": "Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL.",
+      "date_from": "2026-08-31T18:30:00.000Z",
       "funds_managed": [
         {
           "scheme_name": "HDFC Flexi Cap Direct Plan Growth",
@@ -139,6 +139,16 @@
           "search_id": "hdfc-large-cap-fund-direct-growth"
         },
         {
+          "scheme_name": "H SIF Hybrid Long Short Fund Direct Growth",
+          "scheme_code": "SIF-194",
+          "search_id": "h-sif-hybrid-long-short-fund-direct-growth"
+        },
+        {
+          "scheme_name": "H SIF Equity Ex Top 100 Long Short Fund Direct Growth",
+          "scheme_code": "SIF-208",
+          "search_id": "h-sif-equity-ex-top-100-long-short-fund-direct-growth"
+        },
+        {
           "scheme_name": "HDFC Credit Risk Fund Direct Growth",
           "scheme_code": "128051",
           "search_id": "hdfc-credit-risk-fund-direct-growth"
@@ -159,6 +169,11 @@
           "search_id": "hdfc-large-mid-cap-fund-direct-growth"
         },
         {
+          "scheme_name": "HDFC Small Cap Fund Direct Growth",
+          "scheme_code": "130503",
+          "search_id": "hdfc-small-cap-fund-direct-growth"
+        },
+        {
           "scheme_name": "HDFC Ultra Short Term Fund Direct Growth",
           "scheme_code": "145034",
           "search_id": "hdfc-ultra-short-term-fund-direct-growth"
@@ -169,14 +184,29 @@
           "search_id": "hdfc-liquid-fund-direct-growth"
         },
         {
-          "scheme_name": "HDFC Overnight Fund Direct Growth",
-          "scheme_code": "119110",
-          "search_id": "hdfc-overnight-fund-direct-growth"
-        },
-        {
           "scheme_name": "HDFC Money Market Fund Direct Growth",
           "scheme_code": "119092",
           "search_id": "hdfc-money-market-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Retirement Fund Equity Plan Direct Growth",
+          "scheme_code": "136094",
+          "search_id": "hdfc-retirement-fund-equity-plan-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Retirement Fund Hybrid Equity Plan Direct Growth",
+          "scheme_code": "136464",
+          "search_id": "hdfc-retirement-fund-hybrid-equity-plan-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Retirement Fund Hybrid Debt Plan Direct Growth",
+          "scheme_code": "136465",
+          "search_id": "hdfc-retirement-fund-hybrid-debt-plan-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Dividend Yield Fund Direct Growth",
+          "scheme_code": "148609",
+          "search_id": "hdfc-dividend-yield-fund-direct-growth"
         },
         {
           "scheme_name": "HDFC Housing Opportunities Fund Direct Growth",
@@ -247,6 +277,144 @@
           "scheme_name": "HDFC Innovation Fund Direct Growth",
           "scheme_code": "153620",
           "search_id": "hdfc-innovation-fund-direct-growth"
+        }
+      ]
+    },
+    {
+      "person_name": "Bhagyesh Kagalkar",
+      "education": "Mr. Kagalkar is a B.E. (Production) and MMS (Finance)",
+      "experience": "Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust.",
+      "date_from": "2026-08-25T18:30:00.000Z",
+      "funds_managed": [
+        {
+          "scheme_name": "HDFC Flexi Cap Direct Plan Growth",
+          "scheme_code": "118955",
+          "search_id": "hdfc-equity-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Focused Fund Direct Growth",
+          "scheme_code": "118950",
+          "search_id": "hdfc-focused-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Infrastructure Fund Direct Growth",
+          "scheme_code": "118979",
+          "search_id": "hdfc-infrastructure-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Conservative Hybrid Fund Direct Growth",
+          "scheme_code": "119118",
+          "search_id": "hdfc-conservative-hybrid-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Mid Cap Fund Direct Growth",
+          "scheme_code": "118989",
+          "search_id": "hdfc-mid-cap-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Equity Savings Direct Plan Growth",
+          "scheme_code": "119128",
+          "search_id": "hdfc-equity-savings-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Multi Asset Allocation Fund Direct Growth",
+          "scheme_code": "119131",
+          "search_id": "hdfc-multi-asset-allocation-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Aggressive Hybrid Fund Direct Plan Growth",
+          "scheme_code": "119062",
+          "search_id": "hdfc-aggressive-hybrid-fund-direct-plan-growth"
+        },
+        {
+          "scheme_name": "HDFC Large Cap Fund Direct Growth",
+          "scheme_code": "119018",
+          "search_id": "hdfc-large-cap-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Large & Mid Cap Fund Direct Growth",
+          "scheme_code": "130498",
+          "search_id": "hdfc-large-mid-cap-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Small Cap Fund Direct Growth",
+          "scheme_code": "130503",
+          "search_id": "hdfc-small-cap-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Dividend Yield Fund Direct Growth",
+          "scheme_code": "148609",
+          "search_id": "hdfc-dividend-yield-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Housing Opportunities Fund Direct Growth",
+          "scheme_code": "141924",
+          "search_id": "hdfc-housing-opportunities-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Multi Asset Active FoF Direct Growth",
+          "scheme_code": "148903",
+          "search_id": "hdfc-multi-asset-active-fof-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Banking & Financial Services Fund Direct Growth",
+          "scheme_code": "148986",
+          "search_id": "hdfc-banking-financial-services-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Multi Cap Fund Direct Growth",
+          "scheme_code": "149368",
+          "search_id": "hdfc-multi-cap-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Business Cycle Fund Direct Growth",
+          "scheme_code": "150805",
+          "search_id": "hdfc-business-cycle-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC MNC Fund Direct Growth",
+          "scheme_code": "151458",
+          "search_id": "hdfc-mnc-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Defence Fund Direct Growth",
+          "scheme_code": "151750",
+          "search_id": "hdfc-defence-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Consumption Fund Direct Growth",
+          "scheme_code": "151804",
+          "search_id": "hdfc-consumption-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Transportation and Logistics Fund Direct Growth",
+          "scheme_code": "151901",
+          "search_id": "hdfc-transportation-and-logistics-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Technology Fund Direct Growth",
+          "scheme_code": "152059",
+          "search_id": "hdfc-technology-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Pharma And Healthcare Fund Direct Growth",
+          "scheme_code": "152082",
+          "search_id": "hdfc-pharma-and-healthcare-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Manufacturing Fund Direct Growth",
+          "scheme_code": "152600",
+          "search_id": "hdfc-manufacturing-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Innovation Fund Direct Growth",
+          "scheme_code": "153620",
+          "search_id": "hdfc-innovation-fund-direct-growth"
+        },
+        {
+          "scheme_name": "HDFC Gold Silver Passive FoF Direct Growth",
+          "scheme_code": "154355",
+          "search_id": "hdfc-gold-silver-passive-fof-direct-growth"
         }
       ]
     }
@@ -1560,17 +1728,17 @@
   "historical_returns": {
     "simple_return": {
       "scheme_code": "149368",
-      "return1d": 0.51,
-      "return1w": -0.55,
-      "return1m": 3.78,
-      "return3m": 2.99,
-      "return6m": 8.3,
-      "return9m": 8.3,
-      "return1y": 1.03,
-      "return2y": 2.35,
-      "return3y": 32.68,
-      "return4y": 78,
-      "return5y": 104.36,
+      "return1d": 0.27,
+      "return1w": 0.08,
+      "return1m": 4.06,
+      "return3m": 3.37,
+      "return6m": 9.85,
+      "return9m": 8.6,
+      "return1y": 2.73,
+      "return2y": 2.63,
+      "return3y": 33.26,
+      "return4y": 77.62,
+      "return5y": 104.92,
       "return7y": null,
       "return10y": null,
       "return_default": null,
@@ -1580,14 +1748,14 @@
       "standard_deviation": null,
       "risk_rating": null,
       "risk": null,
-      "return_since_created": 104.36,
-      "cat_return3m": 2.81,
-      "cat_return6m": 10.19,
-      "cat_return1y": 9.11,
-      "cat_return3y": 45.78,
-      "cat_return5y": 101.13,
-      "cat_return10y": 359.75,
-      "cat_return_since_launch": 155.71,
+      "return_since_created": 104.92,
+      "cat_return3m": 2.95,
+      "cat_return6m": 12.04,
+      "cat_return1y": 11.1,
+      "cat_return3y": 46.35,
+      "cat_return5y": 99.01,
+      "cat_return10y": 353.47,
+      "cat_return_since_launch": 156.27,
       "rank3m": null,
       "rank6m": null,
       "rank1yr": null,
@@ -1622,14 +1790,14 @@
       "return1d": null,
       "return1w": null,
       "return1m": null,
-      "return3m": 76.61,
-      "return6m": 19.25,
-      "return9m": 18.04,
-      "return1y": 12.29,
-      "return2y": 6.6,
-      "return3y": 5.4,
-      "return4y": 10.27,
-      "return5y": 13.05,
+      "return3m": 78.62,
+      "return6m": 20.42,
+      "return9m": 18.79,
+      "return1y": 12.85,
+      "return2y": 6.87,
+      "return3y": 5.58,
+      "return4y": 10.4,
+      "return5y": 13.15,
       "return7y": null,
       "return10y": null,
       "return_default": null,
@@ -1639,7 +1807,7 @@
       "standard_deviation": null,
       "risk_rating": null,
       "risk": null,
-      "return_since_created": 13.05,
+      "return_since_created": 13.15,
       "cat_return3m": null,
       "cat_return6m": null,
       "cat_return1y": null,
@@ -1679,16 +1847,16 @@
     "return_stats": [
       {
         "scheme_code": "149368",
-        "return1d": 0.51,
-        "return1w": -0.55,
-        "return1m": 3.78,
-        "return3m": 2.99,
-        "return6m": 8.3,
-        "return9m": 8.3,
-        "return1y": 1.03,
-        "return2y": 1.17,
-        "return3y": 9.88,
-        "return4y": 15.49,
+        "return1d": 0.27,
+        "return1w": 0.08,
+        "return1m": 4.06,
+        "return3m": 3.37,
+        "return6m": 9.85,
+        "return9m": 8.6,
+        "return1y": 2.73,
+        "return2y": 1.31,
+        "return3y": 10.03,
+        "return4y": 15.43,
         "return5y": null,
         "return7y": null,
         "return10y": null,
@@ -1699,7 +1867,7 @@
         "standard_deviation": 17.09,
         "risk_rating": null,
         "risk": "Very High",
-        "return_since_created": 15.38,
+        "return_since_created": 15.44,
         "cat_return3m": 2.03,
         "cat_return6m": 9.36,
         "cat_return1y": 8.34,
@@ -1708,9 +1876,9 @@
         "cat_return10y": null,
         "cat_return_since_launch": 19.34,
         "rank3m": 17,
-        "rank6m": 21,
-        "rank1yr": 35,
-        "rank3yr": 20,
+        "rank6m": 23,
+        "rank1yr": 36,
+        "rank3yr": 21,
         "rank5yr": null,
         "rank10yr": null,
         "rank_count3m": 36,
@@ -1727,10 +1895,10 @@
         "sortino_ratio": 0.54,
         "information_ratio": -0.17,
         "plan_id": null,
-        "vro_return_ytd": 1.46,
-        "vro_return9m": 8.3,
-        "vro_return2y": 1.17,
-        "vro_return4y": 15.49,
+        "vro_return_ytd": 1.74,
+        "vro_return9m": 8.6,
+        "vro_return2y": 1.31,
+        "vro_return4y": 15.43,
         "vro_return_date": null,
         "vro_modified_ts": null,
         "vro_row_number": null,
@@ -1740,8 +1908,8 @@
     "stats": [
       {
         "type": "FUND_RETURN",
-        "stat_1y": 1.03,
-        "stat_3y": 9.88,
+        "stat_1y": 2.73,
+        "stat_3y": 10.03,
         "stat_5y": null,
         "stat_all": null,
         "title": "Fund Returns"
@@ -1765,6 +1933,27 @@
     ],
     "portfolio_turnover": 45.0,
     "historic_fund_expense": [
+      {
+        "expense_ratio": 0.94,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-12-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.94,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-12-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.94,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-12-05T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
       {
         "expense_ratio": 0.94,
         "base_expense_ratio": 0.7,
@@ -1827,27 +2016,6 @@
         "as_on_date": "2026-11-26T00:00:00",
         "frequency": null,
         "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.95,
-        "base_expense_ratio": 0.7,
-        "as_on_date": "2026-11-25T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.95,
-        "base_expense_ratio": 0.7,
-        "as_on_date": "2026-11-24T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.95,
-        "base_expense_ratio": 0.7,
-        "as_on_date": "2026-11-23T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
       }
     ]
   },
@@ -1875,11 +2043,11 @@
     },
     {
       "question": "p_return_analysis",
-      "answer": "1Y annualised returns higher than category average by 0.1%"
+      "answer": "1Y annualised returns higher than category average by 1.8%"
     },
     {
       "question": "c_return_analysis",
-      "answer": "3Y annualised returns lower than category average by 8.66%"
+      "answer": "3Y annualised returns lower than category average by 8.51%"
     },
     {
       "question": "rating_analysis",
@@ -1898,10 +2066,10 @@
     "about": "",
     "investment_objective": "The scheme seeks to generate long term capital appreciation by investing in equity and equity related securities of large cap, mid cap and small cap companies.",
     "fund_house_section": "",
-    "fund_management_section": "AK Amar Kalkundrikar Sep 2025 - Present View details Education Mr. Kalkundrikar has done B.Com, CA, CFA, and MBA from Columbia Business School. Experience Prior to joining HDFC Asset Management Company Limited, he has worked with Nippon India Mutual Fund, and HDFC AMC. He worked with multiple roles at HDFC MF. Also manages these schemes HDFC ELSS Tax Saver Fund Direct Plan Growth HDFC Multi Cap Fund Direct Growth DM Dhruv Muchhal Jun 2023 - Present View details Education Mr. Dhruv has done B.Com, CA and CFA Experience Prior to joining HDFC MF,he has worked with Motilal Oswal Financial Services Ltd., Goldman Sachs, CRISIL Global Research & Analytics and Deloitte Haskins & Sells Also manages these schemes HDFC Flexi Cap Direct Plan Growth HDFC Value Fund Direct Plan Growth HDFC Ultra Short to Short Term Fund Direct Growth HDFC Focused Fund Direct Growth HDFC Floating Interest Rates Fund Direct Plan Growth HDFC Balanced Advantage Fund Direct Growth HDFC Dynamic Term Fund Direct Plan Growth HDFC Medium Term Fund Direct Growth HDFC Medium to Long Term Fund Direct Growth HDFC Infrastructure Fund Direct Growth HDFC Corporate Bond Fund Direct Plan Growth HDFC Conservative Hybrid Fund Direct Growth HDFC Mid Cap Fund Direct Growth HDFC Equity Savings Direct Plan Growth HDFC Multi Asset Allocation Fund Direct Growth HDFC Aggressive Hybrid Fund Direct Plan Growth HDFC Short Term Fund Direct Plan Growth HDFC ELSS Tax Saver Fund Direct Plan Growth HDFC Large Cap Fund Direct Growth HDFC Credit Risk Fund Direct Growth HDFC Banking and PSU Debt Fund Direct Growth HDFC Arbitrage Fund Direct Growth HDFC Large & Mid Cap Fund Direct Growth HDFC Ultra Short Term Fund Direct Growth HDFC Liquid Direct Plan Growth HDFC Overnight Fund Direct Growth HDFC Money Market Fund Direct Growth HDFC Housing Opportunities Fund Direct Growth HDFC Banking & Financial Services Fund Direct Growth HDFC Multi Cap Fund Direct Growth HDFC Business Cycle Fund Direct Growth HDFC Long Term Fund Direct Growth HDFC MNC Fund Direct Growth HDFC Defence Fund Direct Growth HDFC Consumption Fund Direct Growth HDFC Transportation and Logistics Fund Direct Growth HDFC Technology Fund Direct Growth HDFC Pharma And Healthcare Fund Direct Growth HDFC Manufacturing Fund Direct Growth HDFC Children's Fund Direct Plan HDFC Innovation Fund Direct Growth",
+    "fund_management_section": "AK Amar Kalkundrikar Sep 2025 - Present View details Education Mr. Kalkundrikar has done B.Com, CA, CFA, and MBA from Columbia Business School. Experience Prior to joining HDFC Asset Management Company Limited, he has worked with Nippon India Mutual Fund, and HDFC AMC. He worked with multiple roles at HDFC MF. Also manages these schemes HDFC ELSS Tax Saver Fund Direct Plan Growth HDFC Multi Cap Fund Direct Growth GA Gopal Agrawal Sep 2026 - Present View details Education Mr.Agrawal is a B.E and MBM. Experience Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL. Also manages these schemes HDFC Flexi Cap Direct Plan Growth HDFC Value Fund Direct Plan Growth HDFC Ultra Short to Short Term Fund Direct Growth HDFC Focused Fund Direct Growth HDFC Floating Interest Rates Fund Direct Plan Growth HDFC Balanced Advantage Fund Direct Growth HDFC Dynamic Term Fund Direct Plan Growth HDFC Medium Term Fund Direct Growth HDFC Medium to Long Term Fund Direct Growth HDFC Infrastructure Fund Direct Growth HDFC Corporate Bond Fund Direct Plan Growth HDFC Conservative Hybrid Fund Direct Growth HDFC Mid Cap Fund Direct Growth HDFC Equity Savings Direct Plan Growth HDFC Multi Asset Allocation Fund Direct Growth HDFC Aggressive Hybrid Fund Direct Plan Growth HDFC Short Term Fund Direct Plan Growth HDFC ELSS Tax Saver Fund Direct Plan Growth HDFC Large Cap Fund Direct Growth H SIF Hybrid Long Short Fund Direct Growth H SIF Equity Ex Top 100 Long Short Fund Direct Growth HDFC Credit Risk Fund Direct Growth HDFC Banking and PSU Debt Fund Direct Growth HDFC Arbitrage Fund Direct Growth HDFC Large & Mid Cap Fund Direct Growth HDFC Small Cap Fund Direct Growth HDFC Ultra Short Term Fund Direct Growth HDFC Liquid Direct Plan Growth HDFC Money Market Fund Direct Growth HDFC Retirement Fund Equity Plan Direct Growth HDFC Retirement Fund Hybrid Equity Plan Direct Growth HDFC Retirement Fund Hybrid Debt Plan Direct Growth HDFC Dividend Yield Fund Direct Growth HDFC Housing Opportunities Fund Direct Growth HDFC Banking & Financial Services Fund Direct Growth HDFC Multi Cap Fund Direct Growth HDFC Business Cycle Fund Direct Growth HDFC Long Term Fund Direct Growth HDFC MNC Fund Direct Growth HDFC Defence Fund Direct Growth HDFC Consumption Fund Direct Growth HDFC Transportation and Logistics Fund Direct Growth HDFC Technology Fund Direct Growth HDFC Pharma And Healthcare Fund Direct Growth HDFC Manufacturing Fund Direct Growth HDFC Children's Fund Direct Plan HDFC Innovation Fund Direct Growth BK Bhagyesh Kagalkar Aug 2026 - Present View details Education Mr. Kagalkar is a B.E. (Production) and MMS (Finance) Experience Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust. Also manages these schemes HDFC Flexi Cap Direct Plan Growth HDFC Focused Fund Direct Growth HDFC Infrastructure Fund Direct Growth HDFC Conservative Hybrid Fund Direct Growth HDFC Mid Cap Fund Direct Growth HDFC Equity Savings Direct Plan Growth HDFC Multi Asset Allocation Fund Direct Growth HDFC Aggressive Hybrid Fund Direct Plan Growth HDFC Large Cap Fund Direct Growth HDFC Large & Mid Cap Fund Direct Growth HDFC Small Cap Fund Direct Growth HDFC Dividend Yield Fund Direct Growth HDFC Housing Opportunities Fund Direct Growth HDFC Multi Asset Active FoF Direct Growth HDFC Banking & Financial Services Fund Direct Growth HDFC Multi Cap Fund Direct Growth HDFC Business Cycle Fund Direct Growth HDFC MNC Fund Direct Growth HDFC Defence Fund Direct Growth HDFC Consumption Fund Direct Growth HDFC Transportation and Logistics Fund Direct Growth HDFC Technology Fund Direct Growth HDFC Pharma And Healthcare Fund Direct Growth HDFC Manufacturing Fund Direct Growth HDFC Innovation Fund Direct Growth HDFC Gold Silver Passive FoF Direct Growth",
     "minimum_investments_section": "Min. for 1st investment ₹100 Min. for 2nd investment ₹100 Min. for SIP ₹100",
     "returns_and_rankings_section": "",
-    "meta_description": "HDFC Multi Cap Fund Direct Growth is Multi Cap Equity mutual fund with risk-reward rating of 2/10. It has track record of 5 years, with three year return of 9.88. Risk is Very High",
+    "meta_description": "HDFC Multi Cap Fund Direct Growth is Multi Cap Equity mutual fund with risk-reward rating of 2/10. It has track record of 5 years, with three year return of 10.03. Risk is Very High",
     "category_helper_text": "Invests in stocks as per Contrarian investment strategy",
     "blocked_reason": null,
     "brochure_link": "https://www.hdfcfund.com/our-products/hdfc-multi-cap-fund",
@@ -1931,7 +2099,7 @@
     "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
     "phone": "022 – 66316333",
     "aum": 933671.13933074,
-    "launch_date": "1999-12-09T18:30:00.827Z",
+    "launch_date": "1999-12-09T18:30:00.939Z",
     "email": "shareholders.relations@hdfcfund.com",
     "rank": "2",
     "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of ₹2,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -1969,7 +2137,7 @@
         "scheme_code": "149368",
         "analysis_type": "PROS",
         "analysis_subject": "p_return_analysis",
-        "analysis_desc": "1Y annualised returns higher than category average by 0.1%",
+        "analysis_desc": "1Y annualised returns higher than category average by 1.8%",
         "analysis_data": "p_return_analysis",
         "rating": null
       },
@@ -1977,7 +2145,7 @@
         "scheme_code": "149368",
         "analysis_type": "CONS",
         "analysis_subject": "c_return_analysis",
-        "analysis_desc": "3Y annualised returns lower than category average by 8.66%",
+        "analysis_desc": "3Y annualised returns lower than category average by 8.51%",
         "analysis_data": "c_return_analysis",
         "rating": null
       },
@@ -2008,6 +2176,27 @@
       "tags": null
     },
     "historic_fund_expense": [
+      {
+        "expense_ratio": 0.94,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-12-07T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.94,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-12-06T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 0.94,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-12-05T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
       {
         "expense_ratio": 0.94,
         "base_expense_ratio": 0.7,
@@ -2154,27 +2343,6 @@
         "as_on_date": "2026-11-14T00:00:00",
         "frequency": null,
         "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.95,
-        "base_expense_ratio": 0.7,
-        "as_on_date": "2026-11-13T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.95,
-        "base_expense_ratio": 0.7,
-        "as_on_date": "2026-11-12T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.95,
-        "base_expense_ratio": 0.7,
-        "as_on_date": "2026-11-11T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
       }
     ],
     "fund_news": null,
@@ -2188,13 +2356,13 @@
         "sub_sub_category": "",
         "aum": 12234.02,
         "mean_return": 19.33,
-        "return3y": 19.01,
-        "return1y": 17.6,
+        "return3y": 19.25,
+        "return1y": 19.96,
         "return5y": null,
-        "return1m": 6.36,
-        "return3m": 6.41,
-        "return6m": 18.2,
-        "return_since_created": 17.61,
+        "return1m": 6.69,
+        "return3m": 6.29,
+        "return6m": 20.15,
+        "return_since_created": 17.67,
         "min_investment": 100,
         "groww_rating": 5,
         "risk_rating": null,
@@ -2233,13 +2401,13 @@
         "sub_sub_category": "",
         "aum": 4377.31,
         "mean_return": 17.59,
-        "return3y": 16.91,
-        "return1y": 9.41,
+        "return3y": 17.03,
+        "return1y": 11.23,
         "return5y": null,
-        "return1m": 4.34,
-        "return3m": 3.53,
-        "return6m": 11.77,
-        "return_since_created": 19.38,
+        "return1m": 4.53,
+        "return3m": 3.65,
+        "return6m": 13.52,
+        "return_since_created": 19.43,
         "min_investment": 500,
         "groww_rating": 5,
         "risk_rating": null,
@@ -2278,13 +2446,13 @@
         "sub_sub_category": "",
         "aum": 29757.15,
         "mean_return": 16.98,
-        "return3y": 14.77,
-        "return1y": 5.29,
-        "return5y": 18.35,
-        "return1m": 3.83,
-        "return3m": 4.29,
-        "return6m": 8.18,
-        "return_since_created": 16.79,
+        "return3y": 14.83,
+        "return1y": 7.22,
+        "return5y": 17.99,
+        "return1m": 3.72,
+        "return3m": 4.06,
+        "return6m": 9.31,
+        "return_since_created": 16.76,
         "min_investment": 100,
         "groww_rating": 5,
         "risk_rating": null,
@@ -2323,13 +2491,13 @@
         "sub_sub_category": "",
         "aum": 17967.42,
         "mean_return": 14.13,
-        "return3y": 12.22,
-        "return1y": 6.42,
-        "return5y": 14.8,
-        "return1m": 2.22,
-        "return3m": -2.47,
-        "return6m": 1.69,
-        "return_since_created": 15.71,
+        "return3y": 12.61,
+        "return1y": 9.14,
+        "return5y": 14.6,
+        "return1m": 3.19,
+        "return3m": -1.66,
+        "return6m": 4.73,
+        "return_since_created": 15.78,
         "min_investment": 5000,
         "groww_rating": 4,
         "risk_rating": null,
@@ -2366,15 +2534,15 @@
         "category": "Equity",
         "sub_category": "Multi Cap",
         "sub_sub_category": "",
-        "aum": 52432.3,
+        "aum": 58200.05,
         "mean_return": 13.97,
-        "return3y": 12.07,
-        "return1y": 3.01,
-        "return5y": 17.13,
-        "return1m": 3.68,
-        "return3m": 2.77,
-        "return6m": 5.54,
-        "return_since_created": 15.66,
+        "return3y": 12.05,
+        "return1y": 4.13,
+        "return5y": 16.69,
+        "return1m": 3.62,
+        "return3m": 2.67,
+        "return6m": 7.14,
+        "return_since_created": 15.65,
         "min_investment": 100,
         "groww_rating": 4,
         "risk_rating": null,
@@ -2395,7 +2563,7 @@
         "scheme_type": "Growth",
         "logo_url": "https://assets-netstorage.groww.in/mf-assets/logos/reliance_groww.png",
         "groww_scheme_code": "INF204K01XF9",
-        "expense_ratio": "0.85",
+        "expense_ratio": "0.84",
         "base_expense_ratio": "0.58",
         "swp_frequencies": null,
         "tag": null,
