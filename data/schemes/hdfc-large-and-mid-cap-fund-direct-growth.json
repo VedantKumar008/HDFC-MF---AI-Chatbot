@@ -3,7 +3,7 @@
   "scheme_name": "HDFC Large & Mid Cap Fund Direct Growth",
   "fund_name": "HDFC Large & Mid Cap Fund",
   "groww_url": "https://groww.in/mutual-funds/hdfc-large-and-mid-cap-fund-direct-growth",
-  "scraped_at": "2026-12-09T17:09:38.682880+00:00",
+  "scraped_at": "2026-12-10T18:42:42.804711+00:00",
   "category": "Equity",
   "sub_category": "Large & MidCap",
   "super_category": "HDFC Large & Mid Cap Fund",
@@ -11,10 +11,10 @@
   "plan_type": "Direct",
   "description": "The scheme seeks to generate long term capital appreciation/income from a portfolio, predominantly invested in equity and equity related instruments.",
   "fund_objective": "The scheme seeks to generate long term capital appreciation/income from a portfolio, predominantly invested in equity and equity related instruments.",
-  "nav": 381.008,
-  "nav_date": "08-Dec-2026",
-  "aum": 28087.7,
-  "expense_ratio": 0.91,
+  "nav": 378.821,
+  "nav_date": "10-Dec-2026",
+  "aum": 31005.54,
+  "expense_ratio": 0.9,
   "exit_load": "Exit load of 1% if redeemed within 1 year",
   "risk_level": "Moderately High Riskometer",
   "fund_manager": "Vinay Kulkarni",
@@ -408,9 +408,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 3.93,
+      "corpus_per": 4.19,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "HDFC Bank Ltd",
@@ -418,19 +418,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 3.62,
+      "corpus_per": 4.14,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Bharti Airtel Ltd",
-      "sector_name": "Technology",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 2.04,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Axis Bank Ltd",
@@ -438,19 +428,19 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.97,
+      "corpus_per": 2.04,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Gland Pharma Ltd",
-      "sector_name": "Healthcare",
+      "company_name": "Bharti Airtel Ltd",
+      "sector_name": "Technology",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.54,
+      "corpus_per": 2.01,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "State Bank of India",
@@ -458,9 +448,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.44,
+      "corpus_per": 1.58,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Reliance Industries Ltd",
@@ -468,9 +458,19 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.42,
+      "corpus_per": 1.47,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Gland Pharma Ltd",
+      "sector_name": "Healthcare",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 1.45,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Kotak Mahindra Bank Ltd",
@@ -478,19 +478,19 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.38,
+      "corpus_per": 1.35,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Mphasis Ltd",
-      "sector_name": "Technology",
+      "company_name": "Prestige Estates Projects Ltd",
+      "sector_name": "Real Estate",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.38,
+      "corpus_per": 1.34,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Aurobindo Pharma Ltd",
@@ -500,7 +500,7 @@
       "rating": null,
       "corpus_per": 1.29,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Fortis Healthcare Ltd",
@@ -508,29 +508,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.29,
+      "corpus_per": 1.28,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Prestige Estates Projects Ltd",
-      "sector_name": "Real Estate",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 1.29,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Infosys Ltd",
-      "sector_name": "Technology",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 1.27,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Zomato Ltd",
@@ -538,39 +518,19 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.27,
+      "corpus_per": 1.28,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Maruti Suzuki India Ltd",
-      "sector_name": "Consumer Discretionary",
+      "company_name": "Mphasis Ltd",
+      "sector_name": "Technology",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.19,
+      "corpus_per": 1.21,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Ajanta Pharma Ltd",
-      "sector_name": "Healthcare",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 1.12,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Indusind Bank Ltd",
-      "sector_name": "Financial",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 1.12,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Max Financial Services Ltd",
@@ -578,9 +538,39 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.11,
+      "corpus_per": 1.2,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Maruti Suzuki India Ltd",
+      "sector_name": "Consumer Discretionary",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 1.16,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Indusind Bank Ltd",
+      "sector_name": "Financial",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 1.15,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Infosys Ltd",
+      "sector_name": "Technology",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 1.03,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Larsen & Toubro Ltd",
@@ -588,59 +578,19 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.03,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Coforge Ltd",
-      "sector_name": "Technology",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 1.01,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Lupin Ltd",
-      "sector_name": "Healthcare",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
       "corpus_per": 1.0,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "HCL Technologies Ltd",
-      "sector_name": "Technology",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.99,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Ipca Laboratories Ltd",
+      "company_name": "Ajanta Pharma Ltd",
       "sector_name": "Healthcare",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.97,
+      "corpus_per": 0.98,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "The Indian Hotels Company Ltd",
-      "sector_name": "Consumer Discretionary",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.96,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Shriram Transport Finance Company Ltd",
@@ -648,69 +598,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.94,
+      "corpus_per": 0.98,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Mahindra & Mahindra Financial Services Ltd",
-      "sector_name": "Financial",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.92,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Eicher Motors Ltd",
-      "sector_name": "Consumer Discretionary",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.9,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Hindustan Petroleum Corporation Ltd",
-      "sector_name": "Energy & Utilities",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.89,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Glenmark Pharmaceuticals Ltd",
-      "sector_name": "Healthcare",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.86,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Persistent Systems Ltd",
-      "sector_name": "Technology",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.86,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Bajaj Finance Ltd",
-      "sector_name": "Financial",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.85,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Divi's Laboratories Ltd",
@@ -718,39 +608,39 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.85,
+      "corpus_per": 0.95,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Interglobe Aviation Ltd",
-      "sector_name": "Industrials",
+      "company_name": "Lupin Ltd",
+      "sector_name": "Healthcare",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.85,
+      "corpus_per": 0.95,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Balkrishna Industries Ltd",
-      "sector_name": "Consumer Discretionary",
+      "company_name": "Glenmark Pharmaceuticals Ltd",
+      "sector_name": "Healthcare",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.83,
+      "corpus_per": 0.94,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Bharat Forge Ltd",
-      "sector_name": "Consumer Discretionary",
+      "company_name": "Coforge Ltd",
+      "sector_name": "Technology",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.83,
+      "corpus_per": 0.94,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Alkem Laboratories Ltd",
@@ -758,9 +648,79 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.82,
+      "corpus_per": 0.94,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Eicher Motors Ltd",
+      "sector_name": "Consumer Discretionary",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.91,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Hindustan Petroleum Corporation Ltd",
+      "sector_name": "Energy & Utilities",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.91,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Mahindra & Mahindra Financial Services Ltd",
+      "sector_name": "Financial",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.91,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "HCL Technologies Ltd",
+      "sector_name": "Technology",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.9,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Bajaj Finance Ltd",
+      "sector_name": "Financial",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.89,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Interglobe Aviation Ltd",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.89,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Balkrishna Industries Ltd",
+      "sector_name": "Consumer Discretionary",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.88,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "LIC Housing Finance Ltd",
@@ -768,9 +728,59 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.79,
+      "corpus_per": 0.86,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Persistent Systems Ltd",
+      "sector_name": "Technology",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.83,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "The Indian Hotels Company Ltd",
+      "sector_name": "Consumer Discretionary",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.81,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Repo",
+      "sector_name": "Unspecified",
+      "nature_name": "CASH",
+      "instrument_name": "Repo",
+      "rating": null,
+      "corpus_per": 0.81,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Bharat Forge Ltd",
+      "sector_name": "Consumer Discretionary",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.8,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Ipca Laboratories Ltd",
+      "sector_name": "Healthcare",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.8,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "NTPC Ltd",
@@ -778,49 +788,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.78,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Escorts Kubota Ltd",
-      "sector_name": "Industrials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.76,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Hindalco Industries Ltd",
-      "sector_name": "Materials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
       "corpus_per": 0.75,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Solar Industries India Ltd",
-      "sector_name": "Materials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.75,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Tata Consultancy Services Ltd",
-      "sector_name": "Technology",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.75,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Jindal Steel & Power Ltd",
@@ -828,19 +798,39 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.74,
+      "corpus_per": 0.73,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Adani Transmission Ltd",
-      "sector_name": "Energy & Utilities",
+      "company_name": "Motilal Oswal Financial Services Ltd",
+      "sector_name": "Financial",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.73,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Hindalco Industries Ltd",
+      "sector_name": "Materials",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.72,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Solar Industries India Ltd",
+      "sector_name": "Materials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.72,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Sun Pharmaceutical Industries Ltd",
@@ -850,7 +840,17 @@
       "rating": null,
       "corpus_per": 0.71,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Escorts Kubota Ltd",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.7,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Hindustan Aeronautics Ltd",
@@ -858,29 +858,19 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.69,
+      "corpus_per": 0.68,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Bharat Electronics Ltd",
-      "sector_name": "Industrials",
+      "company_name": "Tata Consultancy Services Ltd",
+      "sector_name": "Technology",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.66,
+      "corpus_per": 0.67,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "FSN E-Commerce Ventures Ltd",
-      "sector_name": "Consumer Discretionary",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.66,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "L&T Finance Holdings Ltd",
@@ -890,47 +880,37 @@
       "rating": null,
       "corpus_per": 0.65,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Kaynes Technology India Ltd",
-      "sector_name": "Industrials",
+      "company_name": "AU Small Finance Bank Ltd",
+      "sector_name": "Financial",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.65,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Avalon Technologies Ltd.",
+      "company_name": "Bharat Electronics Ltd",
       "sector_name": "Industrials",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.65,
+      "corpus_per": 0.64,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "The Federal Bank Ltd",
-      "sector_name": "Financial",
+      "company_name": "Adani Transmission Ltd",
+      "sector_name": "Energy & Utilities",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.62,
+      "corpus_per": 0.64,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Motilal Oswal Financial Services Ltd",
-      "sector_name": "Financial",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.62,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Ambuja Cements Ltd",
@@ -938,9 +918,29 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.61,
+      "corpus_per": 0.63,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "The Federal Bank Ltd",
+      "sector_name": "Financial",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.63,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "FSN E-Commerce Ventures Ltd",
+      "sector_name": "Consumer Discretionary",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.62,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Indian Bank",
@@ -950,17 +950,17 @@
       "rating": null,
       "corpus_per": 0.6,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "AU Small Finance Bank Ltd",
+      "company_name": "IDFC First Bank Ltd",
       "sector_name": "Financial",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.6,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Trent Ltd",
@@ -970,17 +970,7 @@
       "rating": null,
       "corpus_per": 0.58,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Repo",
-      "sector_name": "Unspecified",
-      "nature_name": "CASH",
-      "instrument_name": "Repo",
-      "rating": null,
-      "corpus_per": 0.58,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "SBI Life Insurance Company Ltd",
@@ -988,9 +978,19 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.56,
+      "corpus_per": 0.58,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Avalon Technologies Ltd.",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.57,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Torrent Pharmaceuticals Ltd",
@@ -998,9 +998,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.55,
+      "corpus_per": 0.56,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Aster DM Healthcare Ltd",
@@ -1010,27 +1010,27 @@
       "rating": null,
       "corpus_per": 0.55,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "IDFC First Bank Ltd",
-      "sector_name": "Financial",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.54,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Ashok Leyland Ltd",
-      "sector_name": "Industrials",
+      "company_name": "Bosch Ltd",
+      "sector_name": "Consumer Discretionary",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.52,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Hindustan Unilever Ltd",
+      "sector_name": "Consumer Staples",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.52,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "SRF Ltd",
@@ -1040,47 +1040,27 @@
       "rating": null,
       "corpus_per": 0.52,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Tata Steel Ltd",
-      "sector_name": "Materials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.52,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Tech Mahindra Ltd",
+      "company_name": "Kaynes Technology India Ltd",
       "sector_name": "Technology",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.52,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Sona BLW Precision Forgings Ltd",
-      "sector_name": "Consumer Discretionary",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.52,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Bosch Ltd",
-      "sector_name": "Consumer Discretionary",
+      "company_name": "Aditya Birla Capital Ltd",
+      "sector_name": "Financial",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.51,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Bandhan Bank Ltd",
@@ -1090,77 +1070,7 @@
       "rating": null,
       "corpus_per": 0.51,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Steel Authority Of India Ltd",
-      "sector_name": "Materials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.5,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Hindustan Unilever Ltd",
-      "sector_name": "Consumer Staples",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.49,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Aditya Birla Capital Ltd",
-      "sector_name": "Financial",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.49,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Blue Star Ltd",
-      "sector_name": "Industrials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.48,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Cipla Ltd",
-      "sector_name": "Healthcare",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.47,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "PNB Housing Finance Ltd",
-      "sector_name": "Financial",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.47,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Sterlite Technologies Ltd",
-      "sector_name": "Technology",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.47,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Max Healthcare Institute Ltd",
@@ -1168,29 +1078,109 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.46,
+      "corpus_per": 0.51,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Redington Ltd",
+      "company_name": "Ashok Leyland Ltd",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.49,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Sona BLW Precision Forgings Ltd",
+      "sector_name": "Consumer Discretionary",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.49,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Blue Star Ltd",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.47,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Tech Mahindra Ltd",
       "sector_name": "Technology",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.45,
+      "corpus_per": 0.47,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Tata Consumer Products Ltd",
-      "sector_name": "Consumer Staples",
+      "company_name": "Bank Of Baroda",
+      "sector_name": "Financial",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.46,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Navin Fluorine International Ltd",
+      "sector_name": "Materials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.46,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "PNB Housing Finance Ltd",
+      "sector_name": "Financial",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.46,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Tata Steel Ltd",
+      "sector_name": "Materials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.46,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Cipla Ltd",
+      "sector_name": "Healthcare",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.45,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Steel Authority Of India Ltd",
+      "sector_name": "Materials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.45,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Hero Motocorp Ltd",
@@ -1200,17 +1190,17 @@
       "rating": null,
       "corpus_per": 0.44,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Tata Communications Ltd",
-      "sector_name": "Technology",
+      "company_name": "Tata Consumer Products Ltd",
+      "sector_name": "Consumer Staples",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.44,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Voltas Ltd",
@@ -1218,39 +1208,19 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.43,
+      "corpus_per": 0.44,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Bank Of Baroda",
-      "sector_name": "Financial",
+      "company_name": "Tata Communications Ltd",
+      "sector_name": "Technology",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.42,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Indraprastha Gas Ltd",
-      "sector_name": "Energy & Utilities",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.42,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Navin Fluorine International Ltd",
-      "sector_name": "Materials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.42,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "ICICI Lombard General Insurance Company Ltd",
@@ -1260,17 +1230,47 @@
       "rating": null,
       "corpus_per": 0.42,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Paradeep Phosphates Ltd",
-      "sector_name": "Materials",
+      "company_name": "Cholamandalam Investment & Finance Company Ltd",
+      "sector_name": "Financial",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.42,
+      "corpus_per": 0.41,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Indraprastha Gas Ltd",
+      "sector_name": "Energy & Utilities",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.41,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Mahindra & Mahindra Ltd",
+      "sector_name": "Consumer Discretionary",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.41,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Redington Ltd",
+      "sector_name": "Technology",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.41,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Timken India Ltd",
@@ -1280,27 +1280,17 @@
       "rating": null,
       "corpus_per": 0.41,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Cholamandalam Investment & Finance Company Ltd",
-      "sector_name": "Financial",
+      "company_name": "Paradeep Phosphates Ltd",
+      "sector_name": "Materials",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.4,
+      "corpus_per": 0.41,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Power Finance Corporation Ltd",
-      "sector_name": "Financial",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.39,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Apollo Tyres Ltd",
@@ -1308,49 +1298,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.38,
+      "corpus_per": 0.39,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Biocon Ltd",
-      "sector_name": "Healthcare",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.38,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Bharat Petroleum Corporation Ltd",
-      "sector_name": "Energy & Utilities",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.37,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Five-Star Business Finance Ltd",
-      "sector_name": "Financial",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.37,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Tata Motors Ltd",
-      "sector_name": "Industrials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.37,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "ITC Ltd",
@@ -1358,59 +1308,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.36,
+      "corpus_per": 0.39,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Mahindra & Mahindra Ltd",
-      "sector_name": "Consumer Discretionary",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.36,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Power Grid Corporation of India Ltd",
-      "sector_name": "Energy & Utilities",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.36,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Dilip Buildcon Ltd",
-      "sector_name": "Industrials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.36,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Hyundai Motor India Ltd.",
-      "sector_name": "Consumer Discretionary",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.36,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Coromandel International Ltd",
-      "sector_name": "Materials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.35,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Phoenix Mills Ltd",
@@ -1418,9 +1318,49 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.35,
+      "corpus_per": 0.38,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Power Finance Corporation Ltd",
+      "sector_name": "Financial",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.38,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Coromandel International Ltd",
+      "sector_name": "Materials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.37,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Bharat Petroleum Corporation Ltd",
+      "sector_name": "Energy & Utilities",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.36,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Biocon Ltd",
+      "sector_name": "Healthcare",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.36,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "BSE Ltd",
@@ -1428,39 +1368,19 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.35,
+      "corpus_per": 0.36,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Oracle Financial Services Software Ltd",
-      "sector_name": "Technology",
+      "company_name": "Tata Motors Ltd",
+      "sector_name": "Industrials",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.34,
+      "corpus_per": 0.36,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Embassy Office Parks REIT",
-      "sector_name": "Real Estate",
-      "nature_name": "REALEST",
-      "instrument_name": "Real Estate Investment Trusts",
-      "rating": null,
-      "corpus_per": 0.34,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Endurance Technologies Ltd",
-      "sector_name": "Consumer Discretionary",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.32,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Delhivery Ltd",
@@ -1468,19 +1388,129 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.32,
+      "corpus_per": 0.35,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Swiggy Ltd.",
+      "company_name": "Power Grid Corporation of India Ltd",
+      "sector_name": "Energy & Utilities",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.34,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Endurance Technologies Ltd",
+      "sector_name": "Consumer Discretionary",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.34,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Dilip Buildcon Ltd",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.34,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Hyundai Motor India Ltd.",
+      "sector_name": "Consumer Discretionary",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.34,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Sterlite Technologies Ltd",
+      "sector_name": "Technology",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.33,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Five-Star Business Finance Ltd",
+      "sector_name": "Financial",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.33,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Embassy Office Parks REIT",
+      "sector_name": "Real Estate",
+      "nature_name": "REALEST",
+      "instrument_name": "Real Estate Investment Trusts",
+      "rating": null,
+      "corpus_per": 0.31,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Vishal Mega Mart Ltd.",
+      "sector_name": "Consumer Discretionary",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.31,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Oracle Financial Services Software Ltd",
       "sector_name": "Technology",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.3,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Ultratech Cement Ltd",
+      "sector_name": "Materials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.3,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Oberoi Realty Ltd",
+      "sector_name": "Real Estate",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.3,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Global Health Ltd",
+      "sector_name": "Healthcare",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.3,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Dabur India Ltd",
@@ -1490,7 +1520,27 @@
       "rating": null,
       "corpus_per": 0.29,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Godfrey Phillips India Ltd",
+      "sector_name": "Consumer Staples",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.29,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Eris Lifesciences Ltd",
+      "sector_name": "Healthcare",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.29,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "GAIL (India) Ltd",
@@ -1500,77 +1550,17 @@
       "rating": null,
       "corpus_per": 0.28,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Godfrey Phillips India Ltd",
-      "sector_name": "Consumer Staples",
+      "company_name": "Swiggy Ltd.",
+      "sector_name": "Technology",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.28,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "NHPC Ltd",
-      "sector_name": "Energy & Utilities",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.28,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Oil & Natural Gas Corporation Ltd",
-      "sector_name": "Energy & Utilities",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.28,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Ultratech Cement Ltd",
-      "sector_name": "Materials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.28,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Oil India Ltd",
-      "sector_name": "Energy & Utilities",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.28,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Eris Lifesciences Ltd",
-      "sector_name": "Healthcare",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.28,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Vishal Mega Mart Ltd.",
-      "sector_name": "Consumer Staples",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.28,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "GE T&D India Ltd",
@@ -1580,37 +1570,7 @@
       "rating": null,
       "corpus_per": 0.27,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Oberoi Realty Ltd",
-      "sector_name": "Real Estate",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.27,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Suzlon Energy Ltd",
-      "sector_name": "Industrials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.26,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "CreditAccess Grameen Ltd",
-      "sector_name": "Financial",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.26,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Gujarat Fluorochemicals Ltd",
@@ -1618,9 +1578,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.26,
+      "corpus_per": 0.27,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "PB Fintech Ltd",
@@ -1628,9 +1588,39 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
+      "corpus_per": 0.27,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Rubicon Research Ltd.",
+      "sector_name": "Healthcare",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.27,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "NHPC Ltd",
+      "sector_name": "Energy & Utilities",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
       "corpus_per": 0.26,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Sai Life Sciences Ltd.",
+      "sector_name": "Healthcare",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.26,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Asian Paints Ltd",
@@ -1640,17 +1630,27 @@
       "rating": null,
       "corpus_per": 0.25,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Tata Motors Ltd",
-      "sector_name": "Consumer Discretionary",
+      "company_name": "Oil & Natural Gas Corporation Ltd",
+      "sector_name": "Energy & Utilities",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.25,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Suzlon Energy Ltd",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.25,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "UPL Ltd",
@@ -1660,27 +1660,17 @@
       "rating": null,
       "corpus_per": 0.25,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Rubicon Research Ltd.",
-      "sector_name": "Healthcare",
+      "company_name": "Oil India Ltd",
+      "sector_name": "Energy & Utilities",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.25,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Dr. Reddy's Laboratories Ltd",
-      "sector_name": "Healthcare",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.24,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "United Spirits Ltd",
@@ -1690,27 +1680,37 @@
       "rating": null,
       "corpus_per": 0.24,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Sai Life Sciences Ltd.",
+      "company_name": "Wockhardt Ltd",
       "sector_name": "Healthcare",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.24,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Vodafone Idea Ltd",
-      "sector_name": "Technology",
+      "company_name": "Union Bank of India",
+      "sector_name": "Financial",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.23,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "CreditAccess Grameen Ltd",
+      "sector_name": "Financial",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.23,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Avenue Supermarts Ltd",
@@ -1720,37 +1720,7 @@
       "rating": null,
       "corpus_per": 0.23,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Carborundum Universal Ltd",
-      "sector_name": "Materials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.22,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Union Bank of India",
-      "sector_name": "Financial",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.22,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Wockhardt Ltd",
-      "sector_name": "Healthcare",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.22,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "HDFC Life Insurance Co Ltd",
@@ -1758,19 +1728,39 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.22,
+      "corpus_per": 0.23,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "AIA Engineering Ltd",
-      "sector_name": "Industrials",
+      "company_name": "Dr. Reddy's Laboratories Ltd",
+      "sector_name": "Healthcare",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.22,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Tata Motors Ltd",
+      "sector_name": "Consumer Discretionary",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.22,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Emami Ltd",
+      "sector_name": "Consumer Staples",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.21,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Crompton Greaves Consumer Electricals Ltd",
@@ -1780,27 +1770,37 @@
       "rating": null,
       "corpus_per": 0.21,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Emami Ltd",
-      "sector_name": "Consumer Staples",
+      "company_name": "Bank of India",
+      "sector_name": "Financial",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.2,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Info Edge (India) Ltd",
+      "company_name": "Carborundum Universal Ltd",
+      "sector_name": "Materials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.2,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Vodafone Idea Ltd",
       "sector_name": "Technology",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.2,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Mahindra CIE Automotive Ltd",
@@ -1810,7 +1810,7 @@
       "rating": null,
       "corpus_per": 0.2,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Tube Investments Of India Ltd",
@@ -1820,7 +1820,7 @@
       "rating": null,
       "corpus_per": 0.2,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Suven Pharmaceuticals Ltd",
@@ -1830,17 +1830,7 @@
       "rating": null,
       "corpus_per": 0.2,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Diamond Power Infrastructure Ltd",
-      "sector_name": "Industrials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.19,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Havells India Ltd",
@@ -1850,37 +1840,47 @@
       "rating": null,
       "corpus_per": 0.19,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Jubilant FoodWorks Ltd",
-      "sector_name": "Consumer Discretionary",
+      "company_name": "Tata Chemicals Ltd",
+      "sector_name": "Materials",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.19,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "LTIMindtree Ltd",
-      "sector_name": "Technology",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.19,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Bank of India",
-      "sector_name": "Financial",
+      "company_name": "AIA Engineering Ltd",
+      "sector_name": "Materials",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.18,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Diamond Power Infrastructure Ltd",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.18,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Info Edge (India) Ltd",
+      "sector_name": "Technology",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.18,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Samvardhana Motherson International Ltd",
@@ -1890,37 +1890,27 @@
       "rating": null,
       "corpus_per": 0.18,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Supreme Industries Ltd",
-      "sector_name": "Materials",
+      "company_name": "LTIMindtree Ltd",
+      "sector_name": "Technology",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.18,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Tata Chemicals Ltd",
-      "sector_name": "Materials",
+      "company_name": "ICICI Prudential Life Insurance Company Ltd",
+      "sector_name": "Financial",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.18,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "JSW Energy Ltd",
-      "sector_name": "Energy & Utilities",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.18,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "SBI Cards & Payments Services Ltd",
@@ -1930,7 +1920,7 @@
       "rating": null,
       "corpus_per": 0.18,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Devyani International Ltd",
@@ -1940,7 +1930,17 @@
       "rating": null,
       "corpus_per": 0.18,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "ACC Ltd",
+      "sector_name": "Materials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.17,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Bharat Heavy Electricals Ltd",
@@ -1950,7 +1950,17 @@
       "rating": null,
       "corpus_per": 0.17,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Supreme Industries Ltd",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.17,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "TVS Motor Company Ltd",
@@ -1960,67 +1970,27 @@
       "rating": null,
       "corpus_per": 0.17,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "ICICI Prudential Life Insurance Company Ltd",
-      "sector_name": "Financial",
+      "company_name": "Jubilant FoodWorks Ltd",
+      "sector_name": "Consumer Discretionary",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.17,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "ACC Ltd",
-      "sector_name": "Materials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
+      "company_name": "Net Current Assets",
+      "sector_name": "Unspecified",
+      "nature_name": "CASH",
+      "instrument_name": "Net Current Assets",
       "rating": null,
-      "corpus_per": 0.16,
+      "corpus_per": 0.17,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Aarti Industries Ltd",
-      "sector_name": "Materials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.16,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "NLC India Ltd",
-      "sector_name": "Energy & Utilities",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.16,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Whirlpool Of India Ltd",
-      "sector_name": "Consumer Discretionary",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.16,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "UTI Asset Management Company Ltd",
-      "sector_name": "Financial",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.16,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Blue Dart Express Ltd",
@@ -2030,67 +2000,57 @@
       "rating": null,
       "corpus_per": 0.15,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Zydus Lifesciences Ltd",
-      "sector_name": "Healthcare",
+      "company_name": "NLC India Ltd",
+      "sector_name": "Energy & Utilities",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.15,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "PI Industries Ltd",
+      "company_name": "JSW Energy Ltd",
+      "sector_name": "Energy & Utilities",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.15,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "IIFL Wealth Management Ltd",
+      "sector_name": "Financial",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.15,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "UTI Asset Management Company Ltd",
+      "sector_name": "Financial",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.15,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Aarti Industries Ltd",
       "sector_name": "Materials",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.15,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Page Industries Ltd",
-      "sector_name": "Consumer Discretionary",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.15,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Medi Assist Healthcare Services Ltd.",
-      "sector_name": "Industrials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.15,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "REC Ltd",
-      "sector_name": "Financial",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
       "corpus_per": 0.14,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Cholamandalam Financial Holdings Ltd",
-      "sector_name": "Financial",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.14,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Exide Industries Ltd",
@@ -2098,9 +2058,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.13,
+      "corpus_per": 0.14,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Godrej Properties Ltd",
@@ -2108,9 +2068,49 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
+      "corpus_per": 0.14,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Titagarh Wagons Ltd",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.14,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Whirlpool Of India Ltd",
+      "sector_name": "Consumer Discretionary",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.14,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Zydus Lifesciences Ltd",
+      "sector_name": "Healthcare",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
       "corpus_per": 0.13,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Canara Bank",
+      "sector_name": "Financial",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.13,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "IIFL Finance Ltd",
@@ -2120,7 +2120,7 @@
       "rating": null,
       "corpus_per": 0.13,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Kajaria Ceramics Ltd",
@@ -2130,7 +2130,7 @@
       "rating": null,
       "corpus_per": 0.13,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "NUVOCO Vistas Corp Ltd",
@@ -2140,37 +2140,27 @@
       "rating": null,
       "corpus_per": 0.13,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Titagarh Wagons Ltd",
-      "sector_name": "Industrials",
+      "company_name": "REC Ltd",
+      "sector_name": "Financial",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.13,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "HDFC BSE Sensex ETF",
-      "sector_name": "Unspecified",
-      "nature_name": "MF",
-      "instrument_name": "Mutual Fund",
-      "rating": null,
-      "corpus_per": 0.13,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "L&T Technology Services Ltd",
-      "sector_name": "Technology",
+      "company_name": "Cholamandalam Financial Holdings Ltd",
+      "sector_name": "Financial",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.13,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Nippon Life India Asset Management Ltd",
@@ -2180,17 +2170,17 @@
       "rating": null,
       "corpus_per": 0.13,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "IIFL Wealth Management Ltd",
+      "company_name": "Computer Age Management Services Ltd",
       "sector_name": "Financial",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.13,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "One 97 Communications Ltd",
@@ -2200,37 +2190,37 @@
       "rating": null,
       "corpus_per": 0.13,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Canara Bank",
-      "sector_name": "Financial",
+      "company_name": "Medi Assist Healthcare Services Ltd.",
+      "sector_name": "Industrials",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.12,
+      "corpus_per": 0.13,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Zee Entertainment Enterprises Ltd",
+      "company_name": "Page Industries Ltd",
       "sector_name": "Consumer Discretionary",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.12,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Computer Age Management Services Ltd",
-      "sector_name": "Financial",
+      "company_name": "L&T Technology Services Ltd",
+      "sector_name": "Technology",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.12,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Macrotech Developers Ltd",
@@ -2238,9 +2228,29 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
+      "corpus_per": 0.12,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "PI Industries Ltd",
+      "sector_name": "Materials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
       "corpus_per": 0.11,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Zee Entertainment Enterprises Ltd",
+      "sector_name": "Consumer Discretionary",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.11,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Star Health & Allied Insurance Co. Ltd",
@@ -2250,7 +2260,7 @@
       "rating": null,
       "corpus_per": 0.11,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "DCX Systems Ltd",
@@ -2260,7 +2270,7 @@
       "rating": null,
       "corpus_per": 0.11,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Powerica Ltd.",
@@ -2268,9 +2278,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.11,
+      "corpus_per": 0.1,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Container Corporation Of India Ltd",
@@ -2278,9 +2288,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.09,
+      "corpus_per": 0.08,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Deepak Nitrite Ltd",
@@ -2288,29 +2298,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.09,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Bata India Ltd",
-      "sector_name": "Consumer Discretionary",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
       "corpus_per": 0.08,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "United Breweries Ltd",
-      "sector_name": "Consumer Staples",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.08,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Syngene International Ltd",
@@ -2320,17 +2310,17 @@
       "rating": null,
       "corpus_per": 0.08,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "OCCL Ltd.",
-      "sector_name": "Materials",
+      "company_name": "Bata India Ltd",
+      "sector_name": "Consumer Discretionary",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.08,
+      "corpus_per": 0.07,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "JK Cement Ltd",
@@ -2340,7 +2330,7 @@
       "rating": null,
       "corpus_per": 0.07,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Sun TV Network Ltd",
@@ -2350,7 +2340,17 @@
       "rating": null,
       "corpus_per": 0.07,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "United Breweries Ltd",
+      "sector_name": "Consumer Staples",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.07,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Gujarat Gas Ltd",
@@ -2360,7 +2360,7 @@
       "rating": null,
       "corpus_per": 0.07,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Life Insurance Corporation of India",
@@ -2370,17 +2370,7 @@
       "rating": null,
       "corpus_per": 0.07,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Archean Chemical Industries Ltd",
-      "sector_name": "Materials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.07,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Waaree Energies Ltd.",
@@ -2390,17 +2380,7 @@
       "rating": null,
       "corpus_per": 0.07,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Arvind Ltd",
-      "sector_name": "Consumer Discretionary",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.06,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Brigade Enterprises Ltd",
@@ -2410,17 +2390,7 @@
       "rating": null,
       "corpus_per": 0.06,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "CG Power & Industrial Solutions Ltd",
-      "sector_name": "Industrials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.06,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "eClerx Services Ltd",
@@ -2430,27 +2400,7 @@
       "rating": null,
       "corpus_per": 0.06,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "HEXAWARE TECHNOLOGIES LIMITED EQ NEW FV RS.2/-",
-      "sector_name": "Technology",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.06,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "KEC International Ltd",
-      "sector_name": "Diversified",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.06,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Sundram Fasteners Ltd",
@@ -2460,7 +2410,17 @@
       "rating": null,
       "corpus_per": 0.06,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Archean Chemical Industries Ltd",
+      "sector_name": "Materials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.06,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Brainbees Solutions Ltd.",
@@ -2470,27 +2430,57 @@
       "rating": null,
       "corpus_per": 0.06,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Kei Industries Ltd",
+      "company_name": "OCCL Ltd.",
+      "sector_name": "Materials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.06,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Arvind Ltd",
+      "sector_name": "Consumer Discretionary",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.05,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "CG Power & Industrial Solutions Ltd",
       "sector_name": "Industrials",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.05,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "LG Balakrishnan & Brothers Ltd",
+      "company_name": "HEXAWARE TECHNOLOGIES LIMITED EQ NEW FV RS.2/-",
+      "sector_name": "Technology",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.05,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "KEC International Ltd",
       "sector_name": "Industrials",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.05,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "NBCC India Ltd",
@@ -2500,7 +2490,7 @@
       "rating": null,
       "corpus_per": 0.05,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Craftsman Automation Ltd",
@@ -2510,17 +2500,7 @@
       "rating": null,
       "corpus_per": 0.05,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Nazara Technologies Ltd",
-      "sector_name": "Technology",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.05,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Sapphire Foods India Ltd",
@@ -2530,7 +2510,7 @@
       "rating": null,
       "corpus_per": 0.05,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "JSW Infrastructure Ltd",
@@ -2540,7 +2520,7 @@
       "rating": null,
       "corpus_per": 0.05,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Bajaj Housing Finance Ltd.",
@@ -2550,17 +2530,37 @@
       "rating": null,
       "corpus_per": 0.05,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
-      "company_name": "Dixon Technologies (India) Ltd",
+      "company_name": "Kei Industries Ltd",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.04,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "LG Balakrishnan & Brothers Ltd",
       "sector_name": "Consumer Discretionary",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.04,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Dixon Technologies (India) Ltd",
+      "sector_name": "Technology",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.04,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Sterling and Wilson Renewable Energy Ltd",
@@ -2570,17 +2570,17 @@
       "rating": null,
       "corpus_per": 0.04,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Motherson Sumi Wiring India Ltd",
-      "sector_name": "Industrials",
+      "sector_name": "Consumer Discretionary",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.04,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Sula Vineyards Ltd",
@@ -2590,7 +2590,7 @@
       "rating": null,
       "corpus_per": 0.04,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "IKIO LIGHTNING Ltd.",
@@ -2600,7 +2600,7 @@
       "rating": null,
       "corpus_per": 0.04,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "STL Networks Ltd",
@@ -2610,7 +2610,7 @@
       "rating": null,
       "corpus_per": 0.04,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Billionbrains Garage Ventures Ltd.",
@@ -2620,7 +2620,7 @@
       "rating": null,
       "corpus_per": 0.04,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Titan Company Ltd",
@@ -2630,7 +2630,7 @@
       "rating": null,
       "corpus_per": 0.03,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Central Depository Services (India) Ltd",
@@ -2640,7 +2640,7 @@
       "rating": null,
       "corpus_per": 0.03,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Tenneco Clean Air India Ltd.",
@@ -2650,7 +2650,17 @@
       "rating": null,
       "corpus_per": 0.03,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Chemplast Sanmar Ltd",
+      "sector_name": "Materials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.02,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Delta Corp Ltd",
@@ -2660,7 +2670,7 @@
       "rating": null,
       "corpus_per": 0.02,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "ITC Hotels Ltd",
@@ -2670,17 +2680,17 @@
       "rating": null,
       "corpus_per": 0.02,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Indian Railway Catering & Tourism Corporation Ltd",
-      "sector_name": "Industrials",
+      "sector_name": "Consumer Discretionary",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.02,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Fusion Micro Finance Ltd",
@@ -2690,7 +2700,7 @@
       "rating": null,
       "corpus_per": 0.02,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Aarti Pharmalabs Ltd.",
@@ -2700,7 +2710,17 @@
       "rating": null,
       "corpus_per": 0.02,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Cello World Ltd.",
+      "sector_name": "Consumer Discretionary",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.02,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "ICICI Prudential Asset Management Company Ltd.",
@@ -2710,7 +2730,7 @@
       "rating": null,
       "corpus_per": 0.02,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Lumino Industries Ltd.",
@@ -2720,7 +2740,7 @@
       "rating": null,
       "corpus_per": 0.02,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "EAAA India Alternatives Ltd.",
@@ -2730,17 +2750,7 @@
       "rating": null,
       "corpus_per": 0.02,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Chemplast Sanmar Ltd",
-      "sector_name": "Materials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.01,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Godrej Consumer Products Ltd",
@@ -2750,17 +2760,17 @@
       "rating": null,
       "corpus_per": 0.01,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Oriental Carbon & Chemicals Ltd",
-      "sector_name": "Materials",
+      "sector_name": "Financial",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
       "corpus_per": 0.01,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Indigo Paints Ltd",
@@ -2770,7 +2780,7 @@
       "rating": null,
       "corpus_per": 0.01,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Clean Science And Technology Ltd",
@@ -2780,17 +2790,7 @@
       "rating": null,
       "corpus_per": 0.01,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Cello World Ltd.",
-      "sector_name": "Consumer Discretionary",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.01,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Kwality Walls India Ltd",
@@ -2800,7 +2800,7 @@
       "rating": null,
       "corpus_per": 0.01,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "GSPL Transmission Ltd",
@@ -2810,17 +2810,7 @@
       "rating": null,
       "corpus_per": 0.01,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "TCI Express Ltd",
-      "sector_name": "Industrials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.00400994,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "LatentView Analytics Ltd",
@@ -2828,9 +2818,29 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.00373473,
+      "corpus_per": 0.00318975,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "TCI Express Ltd",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.00286917,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Nazara Technologies Ltd",
+      "sector_name": "Technology",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.00262534,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Atul Ltd",
@@ -2838,131 +2848,109 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.000136,
+      "corpus_per": 0.00012385,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Net Payables",
-      "sector_name": "Unspecified",
-      "nature_name": "CASH",
-      "instrument_name": "Net Payables",
-      "rating": null,
-      "corpus_per": -0.04,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     }
   ],
   "asset_allocation": {
     "by_sector": [
       {
         "name": "Financial",
-        "percentage": 29.0
+        "percentage": 30.54
       },
       {
         "name": "Healthcare",
-        "percentage": 14.54
+        "percentage": 14.73
       },
       {
         "name": "Technology",
-        "percentage": 13.0537
+        "percentage": 12.4758
       },
       {
         "name": "Consumer Discretionary",
-        "percentage": 11.69
+        "percentage": 11.8
       },
       {
         "name": "Industrials",
-        "percentage": 10.764
+        "percentage": 9.7529
       },
       {
         "name": "Materials",
-        "percentage": 8.1501
+        "percentage": 7.9701
       },
       {
         "name": "Energy & Utilities",
-        "percentage": 6.57
+        "percentage": 6.37
       },
       {
         "name": "Consumer Staples",
-        "percentage": 2.96
+        "percentage": 2.74
       },
       {
         "name": "Real Estate",
-        "percentage": 2.55
+        "percentage": 2.65
       },
       {
         "name": "Unspecified",
-        "percentage": 0.67
-      },
-      {
-        "name": "Diversified",
-        "percentage": 0.06
+        "percentage": 0.98
       }
     ],
     "by_nature": [
       {
         "name": "EQUITY",
-        "percentage": 98.9979
+        "percentage": 98.7188
       },
       {
         "name": "CASH",
-        "percentage": 0.54
+        "percentage": 0.98
       },
       {
         "name": "REALEST",
-        "percentage": 0.34
-      },
-      {
-        "name": "MF",
-        "percentage": 0.13
+        "percentage": 0.31
       }
     ],
     "by_instrument": [
       {
         "name": "Equity",
-        "percentage": 98.9979
+        "percentage": 98.7188
       },
       {
         "name": "Repo",
-        "percentage": 0.58
+        "percentage": 0.81
       },
       {
         "name": "Real Estate Investment Trusts",
-        "percentage": 0.34
+        "percentage": 0.31
       },
       {
-        "name": "Mutual Fund",
-        "percentage": 0.13
-      },
-      {
-        "name": "Net Payables",
-        "percentage": -0.04
+        "name": "Net Current Assets",
+        "percentage": 0.17
       }
     ],
     "by_market_cap": [
       {
         "name": "Unspecified",
-        "percentage": 100.0079
+        "percentage": 100.0088
       }
     ]
   },
   "historical_returns": {
     "simple_return": {
       "scheme_code": "130498",
-      "return1d": 0.43,
-      "return1w": 0.28,
-      "return1m": 3.99,
-      "return3m": 3.42,
-      "return6m": 10.23,
-      "return9m": 9.46,
-      "return1y": 5.27,
-      "return2y": 7.25,
-      "return3y": 37.92,
-      "return4y": 79.52,
-      "return5y": 98.13,
-      "return7y": 231.11,
-      "return10y": 330.12,
+      "return1d": 0.21,
+      "return1w": 1.32,
+      "return1m": 3.74,
+      "return3m": 4.3,
+      "return6m": 9.27,
+      "return9m": 11.98,
+      "return1y": 5.16,
+      "return2y": 7.5,
+      "return3y": 38.21,
+      "return4y": 81.23,
+      "return5y": 97.79,
+      "return7y": 231.67,
+      "return10y": 329,
       "return_default": null,
       "mean_return": null,
       "sharpe_ratio": null,
@@ -2970,14 +2958,14 @@
       "standard_deviation": null,
       "risk_rating": null,
       "risk": null,
-      "return_since_created": 469.29,
-      "cat_return3m": 3.57,
-      "cat_return6m": 10.68,
-      "cat_return1y": 7.67,
-      "cat_return3y": 44.01,
-      "cat_return5y": 87.9,
-      "cat_return10y": 321.71,
-      "cat_return_since_launch": 273.18,
+      "return_since_created": 470.5,
+      "cat_return3m": 4.12,
+      "cat_return6m": 9.63,
+      "cat_return1y": 7.54,
+      "cat_return3y": 44.21,
+      "cat_return5y": 87.66,
+      "cat_return10y": 320.86,
+      "cat_return_since_launch": 273.58,
       "rank3m": null,
       "rank6m": null,
       "rank1yr": null,
@@ -3012,16 +3000,16 @@
       "return1d": null,
       "return1w": null,
       "return1m": null,
-      "return3m": 81.63,
-      "return6m": 21.99,
-      "return9m": 21.01,
-      "return1y": 14.63,
-      "return2y": 8.84,
-      "return3y": 7.37,
-      "return4y": 11.83,
-      "return5y": 13.81,
+      "return3m": 82.47,
+      "return6m": 22.82,
+      "return9m": 21.54,
+      "return1y": 15.04,
+      "return2y": 9.05,
+      "return3y": 7.51,
+      "return4y": 11.93,
+      "return5y": 13.88,
       "return7y": null,
-      "return10y": 16.57,
+      "return10y": 16.6,
       "return_default": null,
       "mean_return": null,
       "sharpe_ratio": null,
@@ -3029,7 +3017,7 @@
       "standard_deviation": null,
       "risk_rating": null,
       "risk": null,
-      "return_since_created": 14.93,
+      "return_since_created": 14.95,
       "cat_return3m": null,
       "cat_return6m": null,
       "cat_return1y": null,
@@ -3069,19 +3057,19 @@
     "return_stats": [
       {
         "scheme_code": "130498",
-        "return1d": 0.43,
-        "return1w": 0.28,
-        "return1m": 3.99,
-        "return3m": 3.42,
-        "return6m": 10.23,
-        "return9m": 9.46,
-        "return1y": 5.27,
-        "return2y": 3.55,
-        "return3y": 11.3,
-        "return4y": 15.74,
-        "return5y": 14.65,
-        "return7y": 18.62,
-        "return10y": 15.7,
+        "return1d": 0.21,
+        "return1w": 1.32,
+        "return1m": 3.74,
+        "return3m": 4.3,
+        "return6m": 9.27,
+        "return9m": 11.98,
+        "return1y": 5.16,
+        "return2y": 3.68,
+        "return3y": 11.37,
+        "return4y": 16.02,
+        "return5y": 14.61,
+        "return7y": 18.67,
+        "return10y": 15.67,
         "return_default": 9.78,
         "mean_return": 13.47,
         "sharpe_ratio": 0.47,
@@ -3089,7 +3077,7 @@
         "standard_deviation": 16.9,
         "risk_rating": null,
         "risk": "Very High",
-        "return_since_created": 13.29,
+        "return_since_created": 13.3,
         "cat_return3m": 2.45,
         "cat_return6m": 7.74,
         "cat_return1y": 3.91,
@@ -3098,9 +3086,9 @@
         "cat_return10y": 15.58,
         "cat_return_since_launch": 15.84,
         "rank3m": 26,
-        "rank6m": 24,
-        "rank1yr": 24,
-        "rank3yr": 20,
+        "rank6m": 23,
+        "rank1yr": 25,
+        "rank3yr": 19,
         "rank5yr": 8,
         "rank10yr": 7,
         "rank_count3m": 43,
@@ -3117,22 +3105,22 @@
         "sortino_ratio": 0.63,
         "information_ratio": 0.5,
         "plan_id": null,
-        "vro_return_ytd": 3.4,
-        "vro_return9m": 9.46,
-        "vro_return2y": 3.55,
-        "vro_return4y": 15.74,
+        "vro_return_ytd": 3.62,
+        "vro_return9m": 11.98,
+        "vro_return2y": 3.68,
+        "vro_return4y": 16.02,
         "vro_return_date": null,
         "vro_modified_ts": null,
         "vro_row_number": null,
-        "aum": 28087.7
+        "aum": 31005.54
       }
     ],
     "stats": [
       {
         "type": "FUND_RETURN",
-        "stat_1y": 5.27,
-        "stat_3y": 11.3,
-        "stat_5y": 14.65,
+        "stat_1y": 5.16,
+        "stat_3y": 11.37,
+        "stat_5y": 14.61,
         "stat_all": 9.78,
         "title": "Fund Returns"
       },
@@ -3147,7 +3135,7 @@
       {
         "type": "RANK_WITHIN_CATEGORY",
         "stat_1y": 24,
-        "stat_3y": 19,
+        "stat_3y": 20,
         "stat_5y": 8,
         "stat_all": null,
         "title": "Rank Within Category"
@@ -3155,6 +3143,13 @@
     ],
     "portfolio_turnover": 7.0,
     "historic_fund_expense": [
+      {
+        "expense_ratio": 0.9,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-12-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
       {
         "expense_ratio": 0.91,
         "base_expense_ratio": 0.76,
@@ -3231,13 +3226,6 @@
         "as_on_date": "2026-11-27T00:00:00",
         "frequency": null,
         "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.91,
-        "base_expense_ratio": 0.76,
-        "as_on_date": "2026-11-26T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
       }
     ]
   },
@@ -3276,11 +3264,11 @@
     },
     {
       "question": "expense_analysis",
-      "answer": "Lower expense ratio: 0.91%"
+      "answer": "Lower expense ratio: 0.9%"
     },
     {
       "question": "base_expense_analysis",
-      "answer": "Lower base expense ratio: 0.76%"
+      "answer": "Lower base expense ratio: 0.75%"
     },
     {
       "question": "Understand terms",
@@ -3294,7 +3282,7 @@
     "fund_management_section": "GA Gopal Agrawal Jul 2020 - Present View details Education Mr.Agrawal is a B.E and MBM. Experience Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL. Also manages these schemes HDFC Flexi Cap Direct Plan Growth HDFC Value Fund Direct Plan Growth HDFC Ultra Short to Short Term Fund Direct Growth HDFC Focused Fund Direct Growth HDFC Floating Interest Rates Fund Direct Plan Growth HDFC Balanced Advantage Fund Direct Growth HDFC Dynamic Term Fund Direct Plan Growth HDFC Medium Term Fund Direct Growth HDFC Medium to Long Term Fund Direct Growth HDFC Infrastructure Fund Direct Growth HDFC Corporate Bond Fund Direct Plan Growth HDFC Conservative Hybrid Fund Direct Growth HDFC Mid Cap Fund Direct Growth HDFC Equity Savings Direct Plan Growth HDFC Multi Asset Allocation Fund Direct Growth HDFC Aggressive Hybrid Fund Direct Plan Growth HDFC Short Term Fund Direct Plan Growth HDFC ELSS Tax Saver Fund Direct Plan Growth HDFC Large Cap Fund Direct Growth H SIF Hybrid Long Short Fund Direct Growth H SIF Equity Ex Top 100 Long Short Fund Direct Growth HDFC Credit Risk Fund Direct Growth HDFC Banking and PSU Debt Fund Direct Growth HDFC Arbitrage Fund Direct Growth HDFC Large & Mid Cap Fund Direct Growth HDFC Small Cap Fund Direct Growth HDFC Ultra Short Term Fund Direct Growth HDFC Liquid Direct Plan Growth HDFC Money Market Fund Direct Growth HDFC Retirement Fund Equity Plan Direct Growth HDFC Retirement Fund Hybrid Equity Plan Direct Growth HDFC Retirement Fund Hybrid Debt Plan Direct Growth HDFC Dividend Yield Fund Direct Growth HDFC Housing Opportunities Fund Direct Growth HDFC Banking & Financial Services Fund Direct Growth HDFC Multi Cap Fund Direct Growth HDFC Business Cycle Fund Direct Growth HDFC Long Term Fund Direct Growth HDFC MNC Fund Direct Growth HDFC Defence Fund Direct Growth HDFC Consumption Fund Direct Growth HDFC Transportation and Logistics Fund Direct Growth HDFC Technology Fund Direct Growth HDFC Pharma And Healthcare Fund Direct Growth HDFC Manufacturing Fund Direct Growth HDFC Children's Fund Direct Plan HDFC Innovation Fund Direct Growth BK Bhagyesh Kagalkar Aug 2026 - Present View details Education Mr. Kagalkar is a B.E. (Production) and MMS (Finance) Experience Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust. Also manages these schemes HDFC Flexi Cap Direct Plan Growth HDFC Focused Fund Direct Growth HDFC Infrastructure Fund Direct Growth HDFC Conservative Hybrid Fund Direct Growth HDFC Mid Cap Fund Direct Growth HDFC Equity Savings Direct Plan Growth HDFC Multi Asset Allocation Fund Direct Growth HDFC Aggressive Hybrid Fund Direct Plan Growth HDFC Large Cap Fund Direct Growth HDFC Large & Mid Cap Fund Direct Growth HDFC Small Cap Fund Direct Growth HDFC Dividend Yield Fund Direct Growth HDFC Housing Opportunities Fund Direct Growth HDFC Multi Asset Active FoF Direct Growth HDFC Banking & Financial Services Fund Direct Growth HDFC Multi Cap Fund Direct Growth HDFC Business Cycle Fund Direct Growth HDFC MNC Fund Direct Growth HDFC Defence Fund Direct Growth HDFC Consumption Fund Direct Growth HDFC Transportation and Logistics Fund Direct Growth HDFC Technology Fund Direct Growth HDFC Pharma And Healthcare Fund Direct Growth HDFC Manufacturing Fund Direct Growth HDFC Innovation Fund Direct Growth HDFC Gold Silver Passive FoF Direct Growth",
     "minimum_investments_section": "Min. for 1st investment ₹100 Min. for 2nd investment ₹100 Min. for SIP ₹100",
     "returns_and_rankings_section": "",
-    "meta_description": "HDFC Large & Mid Cap Fund Direct Growth is Large & MidCap Equity mutual fund with risk-reward rating of 3/10. It has track record of 13 years, with three year return of 11.3. Risk is Very High",
+    "meta_description": "HDFC Large & Mid Cap Fund Direct Growth is Large & MidCap Equity mutual fund with risk-reward rating of 3/10. It has track record of 13 years, with three year return of 11.37. Risk is Very High",
     "category_helper_text": "Invests in stocks as per Contrarian investment strategy",
     "blocked_reason": null,
     "brochure_link": null,
@@ -3324,7 +3312,7 @@
     "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
     "phone": "022 – 66316333",
     "aum": 933671.13933074,
-    "launch_date": "1999-12-09T18:30:00.428Z",
+    "launch_date": "1999-12-09T18:30:00.086Z",
     "email": "shareholders.relations@hdfcfund.com",
     "rank": "2",
     "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of ₹2,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -3370,16 +3358,16 @@
         "scheme_code": "130498",
         "analysis_type": "PROS",
         "analysis_subject": "expense_analysis",
-        "analysis_desc": "Lower expense ratio: 0.91%",
-        "analysis_data": "0.91",
+        "analysis_desc": "Lower expense ratio: 0.9%",
+        "analysis_data": "0.9",
         "rating": null
       },
       {
         "scheme_code": "130498",
         "analysis_type": "PROS",
         "analysis_subject": "base_expense_analysis",
-        "analysis_desc": "Lower base expense ratio: 0.76%",
-        "analysis_data": "0.76",
+        "analysis_desc": "Lower base expense ratio: 0.75%",
+        "analysis_data": "0.75",
         "rating": null
       }
     ],
@@ -3393,6 +3381,13 @@
       "tags": null
     },
     "historic_fund_expense": [
+      {
+        "expense_ratio": 0.9,
+        "base_expense_ratio": 0.75,
+        "as_on_date": "2026-12-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
       {
         "expense_ratio": 0.91,
         "base_expense_ratio": 0.76,
@@ -3553,13 +3548,6 @@
         "as_on_date": "2026-11-15T00:00:00",
         "frequency": null,
         "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.91,
-        "base_expense_ratio": 0.76,
-        "as_on_date": "2026-11-14T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
       }
     ],
     "fund_news": null,
@@ -3573,13 +3561,13 @@
         "sub_sub_category": "",
         "aum": 15000.97,
         "mean_return": 23.38,
-        "return3y": 22.77,
-        "return1y": 22.45,
-        "return5y": 19.61,
-        "return1m": 7.66,
-        "return3m": 9.93,
-        "return6m": 22.05,
-        "return_since_created": 18.39,
+        "return3y": 22.87,
+        "return1y": 21.8,
+        "return5y": 19.6,
+        "return1m": 7.55,
+        "return3m": 9.94,
+        "return6m": 20.9,
+        "return_since_created": 18.41,
         "min_investment": 100,
         "groww_rating": 5,
         "risk_rating": null,
@@ -3616,15 +3604,15 @@
         "category": "Equity",
         "sub_category": "Large & MidCap",
         "sub_sub_category": "",
-        "aum": 19716.26,
+        "aum": 21572.88,
         "mean_return": 20.51,
-        "return3y": 18.96,
-        "return1y": 16.01,
-        "return5y": 19.03,
-        "return1m": 3.36,
-        "return3m": 0.12,
-        "return6m": 10.46,
-        "return_since_created": 22.15,
+        "return3y": 19.3,
+        "return1y": 16.04,
+        "return5y": 19.2,
+        "return1m": 3.61,
+        "return3m": 1.11,
+        "return6m": 9.76,
+        "return_since_created": 22.3,
         "min_investment": 500,
         "groww_rating": 5,
         "risk_rating": null,
@@ -3661,15 +3649,15 @@
         "category": "Equity",
         "sub_category": "Large & MidCap",
         "sub_sub_category": "",
-        "aum": 20916.46,
+        "aum": 23460.2,
         "mean_return": 17.21,
-        "return3y": 15.76,
-        "return1y": 6.94,
-        "return5y": 17.38,
-        "return1m": 3.43,
-        "return3m": 3.66,
-        "return6m": 8.79,
-        "return_since_created": 15.56,
+        "return3y": 15.84,
+        "return1y": 6.95,
+        "return5y": 17.37,
+        "return1m": 3.25,
+        "return3m": 4.16,
+        "return6m": 8.09,
+        "return_since_created": 15.58,
         "min_investment": 1000,
         "groww_rating": 5,
         "risk_rating": null,
@@ -3706,15 +3694,15 @@
         "category": "Equity",
         "sub_category": "Large & MidCap",
         "sub_sub_category": "",
-        "aum": 30602.76,
+        "aum": 33114.17,
         "mean_return": 13.64,
-        "return3y": 12.17,
-        "return1y": -0.4,
-        "return5y": 14.85,
-        "return1m": 1.98,
-        "return3m": -1.45,
-        "return6m": 5.7,
-        "return_since_created": 15.51,
+        "return3y": 12.1,
+        "return1y": -0.62,
+        "return5y": 14.82,
+        "return1m": 1.62,
+        "return3m": -1.36,
+        "return6m": 4.52,
+        "return_since_created": 15.5,
         "min_investment": 500,
         "groww_rating": 4,
         "risk_rating": null,
@@ -3753,13 +3741,13 @@
         "sub_sub_category": "",
         "aum": 39872.24,
         "mean_return": 13,
-        "return3y": 11.63,
-        "return1y": 1.21,
-        "return5y": 13.34,
-        "return1m": 2.36,
-        "return3m": 2.34,
-        "return6m": 6,
-        "return_since_created": 16.1,
+        "return3y": 11.76,
+        "return1y": 2.85,
+        "return5y": 13.11,
+        "return1m": 1.51,
+        "return3m": 2.57,
+        "return6m": 4.82,
+        "return_since_created": 16.12,
         "min_investment": 5000,
         "groww_rating": 4,
         "risk_rating": null,

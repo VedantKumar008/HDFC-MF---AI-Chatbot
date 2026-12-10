@@ -3,7 +3,7 @@
   "scheme_name": "HDFC Defence Fund Direct Growth",
   "fund_name": "HDFC Defence Fund",
   "groww_url": "https://groww.in/mutual-funds/hdfc-defence-fund-direct-growth",
-  "scraped_at": "2026-12-09T17:09:51.801321+00:00",
+  "scraped_at": "2026-12-10T18:42:56.388149+00:00",
   "category": "Equity",
   "sub_category": "Thematic",
   "super_category": "HDFC Defence Fund",
@@ -11,9 +11,9 @@
   "plan_type": "Direct",
   "description": "The scheme seeks to provide long-term capital appreciation by investing predominantly in equity and equity related securities of Defence & allied sector companies.",
   "fund_objective": "The scheme seeks to provide long-term capital appreciation by investing predominantly in equity and equity related securities of Defence & allied sector companies.",
-  "nav": 32.763,
-  "nav_date": "08-Dec-2026",
-  "aum": 11130.7,
+  "nav": 32.692,
+  "nav_date": "10-Dec-2026",
+  "aum": 12530.79,
   "expense_ratio": 0.89,
   "exit_load": "Exit load of 1%, if redeemed within 1 year.",
   "risk_level": "Very High",
@@ -454,9 +454,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 15.63,
+      "corpus_per": 16.79,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Hindustan Aeronautics Ltd",
@@ -464,9 +464,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 13.54,
+      "corpus_per": 13.86,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Bharat Forge Ltd",
@@ -474,9 +474,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 11.98,
+      "corpus_per": 11.77,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Solar Industries India Ltd",
@@ -484,19 +484,19 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 10.13,
+      "corpus_per": 9.62,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Astra Microwave Products Ltd",
-      "sector_name": "Technology",
+      "sector_name": "Industrials",
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 6.16,
+      "corpus_per": 6.34,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "BEML Ltd",
@@ -504,19 +504,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 5.38,
+      "corpus_per": 5.89,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Eicher Motors Ltd",
-      "sector_name": "Consumer Discretionary",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 4.86,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Bosch Ltd",
@@ -524,9 +514,19 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 4.79,
+      "corpus_per": 5.13,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Eicher Motors Ltd",
+      "sector_name": "Consumer Discretionary",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 4.83,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "MTAR Technologies Ltd",
@@ -534,9 +534,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 4.61,
+      "corpus_per": 3.52,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Bharat Dynamics Ltd",
@@ -544,79 +544,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 2.89,
+      "corpus_per": 2.95,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Cyient DLM Ltd.",
-      "sector_name": "Industrials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 2.7,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Mazagon Dock Shipbuilders Ltd",
-      "sector_name": "Industrials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 2.64,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Centum Electronics Ltd",
-      "sector_name": "Industrials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 2.53,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Premier Explosives Ltd",
-      "sector_name": "Materials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 2.33,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Data Patterns (India) Ltd",
-      "sector_name": "Industrials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 1.81,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Tonbo Imaging India Ltd.",
-      "sector_name": "Industrials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 1.7,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "SEDEMAC Mechatronics Ltd.",
-      "sector_name": "Industrials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 1.11,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Repo",
@@ -624,9 +554,59 @@
       "nature_name": "CASH",
       "instrument_name": "Repo",
       "rating": null,
-      "corpus_per": 1.09,
+      "corpus_per": 2.7,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Mazagon Dock Shipbuilders Ltd",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 2.66,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Cyient DLM Ltd.",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 2.61,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Centum Electronics Ltd",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 2.27,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Data Patterns (India) Ltd",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 1.82,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Tonbo Imaging India Ltd.",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 1.64,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Tata Motors Ltd",
@@ -634,9 +614,19 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 1.08,
+      "corpus_per": 1.37,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "SEDEMAC Mechatronics Ltd.",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 1.07,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "ideaForge Technology Ltd.",
@@ -644,9 +634,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.69,
+      "corpus_per": 0.8,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Power Mech Projects Ltd",
@@ -654,9 +644,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.58,
+      "corpus_per": 0.53,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "PTC Industries Ltd",
@@ -664,9 +654,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.51,
+      "corpus_per": 0.48,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "INDO-MIM Ltd.",
@@ -674,19 +664,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.35,
+      "corpus_per": 0.37,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
-    },
-    {
-      "company_name": "Cochin Shipyard Ltd",
-      "sector_name": "Industrials",
-      "nature_name": "EQUITY",
-      "instrument_name": "Equity",
-      "rating": null,
-      "corpus_per": 0.3,
-      "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Bonfiglioli Transmissions Ltd.",
@@ -694,9 +674,19 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.26,
+      "corpus_per": 0.29,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Cochin Shipyard Ltd",
+      "sector_name": "Industrials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.27,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Diffusion Engineers Ltd.",
@@ -704,9 +694,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.2,
+      "corpus_per": 0.19,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "JNK India Ltd.",
@@ -714,9 +704,19 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.19,
+      "corpus_per": 0.15,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
+    },
+    {
+      "company_name": "Premier Explosives Ltd",
+      "sector_name": "Materials",
+      "nature_name": "EQUITY",
+      "instrument_name": "Equity",
+      "rating": null,
+      "corpus_per": 0.11,
+      "market_cap": null,
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Aequs Ltd.",
@@ -724,9 +724,9 @@
       "nature_name": "EQUITY",
       "instrument_name": "Equity",
       "rating": null,
-      "corpus_per": 0.1,
+      "corpus_per": 0.08,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     },
     {
       "company_name": "Net Payables",
@@ -734,56 +734,56 @@
       "nature_name": "CASH",
       "instrument_name": "Net Payables",
       "rating": null,
-      "corpus_per": -0.14,
+      "corpus_per": -0.11,
       "market_cap": null,
-      "portfolio_date": "2026-10-30T18:30:00.000Z"
+      "portfolio_date": "2026-11-29T18:30:00.000Z"
     }
   ],
   "asset_allocation": {
     "by_sector": [
       {
         "name": "Industrials",
-        "percentage": 58.19
+        "percentage": 65.39
       },
       {
         "name": "Consumer Discretionary",
-        "percentage": 21.63
+        "percentage": 21.73
       },
       {
         "name": "Materials",
-        "percentage": 12.97
-      },
-      {
-        "name": "Technology",
-        "percentage": 6.26
+        "percentage": 10.21
       },
       {
         "name": "Unspecified",
-        "percentage": 0.95
+        "percentage": 2.59
+      },
+      {
+        "name": "Technology",
+        "percentage": 0.08
       }
     ],
     "by_nature": [
       {
         "name": "EQUITY",
-        "percentage": 99.05
+        "percentage": 97.41
       },
       {
         "name": "CASH",
-        "percentage": 0.95
+        "percentage": 2.59
       }
     ],
     "by_instrument": [
       {
         "name": "Equity",
-        "percentage": 99.05
+        "percentage": 97.41
       },
       {
         "name": "Repo",
-        "percentage": 1.09
+        "percentage": 2.7
       },
       {
         "name": "Net Payables",
-        "percentage": -0.14
+        "percentage": -0.11
       }
     ],
     "by_market_cap": [
@@ -796,15 +796,15 @@
   "historical_returns": {
     "simple_return": {
       "scheme_code": "151750",
-      "return1d": 1.36,
-      "return1w": 1.6,
-      "return1m": 10.39,
-      "return3m": 0.56,
-      "return6m": 15.37,
-      "return9m": 24.96,
-      "return1y": 41.61,
-      "return2y": 43.71,
-      "return3y": 128.11,
+      "return1d": -0.48,
+      "return1w": 1.49,
+      "return1m": 8.61,
+      "return3m": 1.31,
+      "return6m": 12.69,
+      "return9m": 27.49,
+      "return1y": 39.54,
+      "return2y": 42.24,
+      "return3y": 127.01,
       "return4y": null,
       "return5y": null,
       "return7y": null,
@@ -816,14 +816,14 @@
       "standard_deviation": null,
       "risk_rating": null,
       "risk": null,
-      "return_since_created": 227.63,
-      "cat_return3m": 2.59,
-      "cat_return6m": 9.16,
-      "cat_return1y": 8.66,
-      "cat_return3y": 43.34,
-      "cat_return5y": 86.61,
-      "cat_return10y": 278.93,
-      "cat_return_since_launch": 106.32,
+      "return_since_created": 226.06,
+      "cat_return3m": 3.2,
+      "cat_return6m": 8.23,
+      "cat_return1y": 8.52,
+      "cat_return3y": 43.17,
+      "cat_return5y": 86.34,
+      "cat_return10y": 279.4,
+      "cat_return_since_launch": 106.53,
       "rank3m": null,
       "rank6m": null,
       "rank1yr": null,
@@ -858,12 +858,12 @@
       "return1d": null,
       "return1w": null,
       "return1m": null,
-      "return3m": 100.87,
-      "return6m": 33.13,
-      "return9m": 39.66,
-      "return1y": 40.14,
-      "return2y": 31.58,
-      "return3y": 26.16,
+      "return3m": 88.68,
+      "return6m": 30,
+      "return9m": 37.52,
+      "return1y": 38.56,
+      "return2y": 30.89,
+      "return3y": 25.75,
       "return4y": null,
       "return5y": null,
       "return7y": null,
@@ -875,7 +875,7 @@
       "standard_deviation": null,
       "risk_rating": null,
       "risk": null,
-      "return_since_created": 30.1,
+      "return_since_created": 29.73,
       "cat_return3m": null,
       "cat_return6m": null,
       "cat_return1y": null,
@@ -915,15 +915,15 @@
     "return_stats": [
       {
         "scheme_code": "151750",
-        "return1d": 1.36,
-        "return1w": 1.6,
-        "return1m": 10.39,
-        "return3m": 0.56,
-        "return6m": 15.37,
-        "return9m": 24.96,
-        "return1y": 41.61,
-        "return2y": 19.82,
-        "return3y": 31.6,
+        "return1d": -0.48,
+        "return1w": 1.49,
+        "return1m": 8.61,
+        "return3m": 1.31,
+        "return6m": 12.69,
+        "return9m": 27.49,
+        "return1y": 39.54,
+        "return2y": 19.27,
+        "return3y": 31.36,
         "return4y": null,
         "return5y": null,
         "return7y": null,
@@ -935,7 +935,7 @@
         "standard_deviation": 31.17,
         "risk_rating": null,
         "risk": "Very High",
-        "return_since_created": 40.09,
+        "return_since_created": 39.86,
         "cat_return3m": 1.41,
         "cat_return6m": 6.75,
         "cat_return1y": 5.9,
@@ -943,8 +943,8 @@
         "cat_return5y": 14.44,
         "cat_return10y": 15.5,
         "cat_return_since_launch": 15.14,
-        "rank3m": 37,
-        "rank6m": 11,
+        "rank3m": 38,
+        "rank6m": 13,
         "rank1yr": 1,
         "rank3yr": 1,
         "rank5yr": null,
@@ -963,21 +963,21 @@
         "sortino_ratio": 1.56,
         "information_ratio": 0.98,
         "plan_id": null,
-        "vro_return_ytd": 36.14,
-        "vro_return9m": 24.96,
-        "vro_return2y": 19.82,
+        "vro_return_ytd": 35.49,
+        "vro_return9m": 27.49,
+        "vro_return2y": 19.27,
         "vro_return4y": null,
         "vro_return_date": null,
         "vro_modified_ts": null,
         "vro_row_number": null,
-        "aum": 11130.7
+        "aum": 12530.79
       }
     ],
     "stats": [
       {
         "type": "FUND_RETURN",
-        "stat_1y": 41.61,
-        "stat_3y": 31.6,
+        "stat_1y": 39.54,
+        "stat_3y": 31.36,
         "stat_5y": null,
         "stat_all": null,
         "title": "Fund Returns"
@@ -999,8 +999,15 @@
         "title": "Rank Within Category"
       }
     ],
-    "portfolio_turnover": 8.0,
+    "portfolio_turnover": 7.0,
     "historic_fund_expense": [
+      {
+        "expense_ratio": 0.89,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-12-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
       {
         "expense_ratio": 0.89,
         "base_expense_ratio": 0.7,
@@ -1077,13 +1084,6 @@
         "as_on_date": "2026-11-27T00:00:00",
         "frequency": null,
         "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.89,
-        "base_expense_ratio": 0.71,
-        "as_on_date": "2026-11-26T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
       }
     ]
   },
@@ -1133,7 +1133,7 @@
     "fund_management_section": "PR Priya Ranjan Apr 2025 - Present View details Education Mr. Ranjan is B.E(Computer Science) and PGDBM (Finance). Experience He has over 14 years of experience in equity research. Also manages these schemes HDFC Gilt Fund Direct Growth HDFC Defence Fund Direct Growth HDFC Transportation and Logistics Fund Direct Growth RB Rahul Baijal Apr 2025 - Present View details Education Mr. Baijal has done PGDM(MBA) from IIM Calcutta and is an engineering graduate of Delhi college of Engineering Experience Prior to joining HDFC Mutual Fund, he has worked with Sundaram Mutual Fund, Bharti AXA Life Insurance, TVF Capital, HSBC Securities, Credit Suisse Securities & Standard Chartered Bank. Also manages these schemes HDFC Large Cap Fund Direct Growth HDFC Business Cycle Fund Direct Growth HDFC Defence Fund Direct Growth BK Bhagyesh Kagalkar Aug 2026 - Present View details Education Mr. Kagalkar is a B.E. (Production) and MMS (Finance) Experience Prior to joining HDFC Asset Management Company Limited, he has worked with Dolat Capital Markets Ltd., India Infoline Ltd., Sun Engineering Ltd., Al Ahlia Portfolio Securities Co., IIT Investrust. Also manages these schemes HDFC Flexi Cap Direct Plan Growth HDFC Focused Fund Direct Growth HDFC Infrastructure Fund Direct Growth HDFC Conservative Hybrid Fund Direct Growth HDFC Mid Cap Fund Direct Growth HDFC Equity Savings Direct Plan Growth HDFC Multi Asset Allocation Fund Direct Growth HDFC Aggressive Hybrid Fund Direct Plan Growth HDFC Large Cap Fund Direct Growth HDFC Large & Mid Cap Fund Direct Growth HDFC Small Cap Fund Direct Growth HDFC Dividend Yield Fund Direct Growth HDFC Housing Opportunities Fund Direct Growth HDFC Multi Asset Active FoF Direct Growth HDFC Banking & Financial Services Fund Direct Growth HDFC Multi Cap Fund Direct Growth HDFC Business Cycle Fund Direct Growth HDFC MNC Fund Direct Growth HDFC Defence Fund Direct Growth HDFC Consumption Fund Direct Growth HDFC Transportation and Logistics Fund Direct Growth HDFC Technology Fund Direct Growth HDFC Pharma And Healthcare Fund Direct Growth HDFC Manufacturing Fund Direct Growth HDFC Innovation Fund Direct Growth HDFC Gold Silver Passive FoF Direct Growth GA Gopal Agrawal Sep 2026 - Present View details Education Mr.Agrawal is a B.E and MBM. Experience Prior to joining HDFC Mutual Fund he has worked with DSP Mutual Fund, Tata AMC, Mirae Asset Mutual Fund ,SBI Mutual Fund, Kotak Securities, HDFC Securities, IDBI Capital, UTI Securities and IPCL. Also manages these schemes HDFC Flexi Cap Direct Plan Growth HDFC Value Fund Direct Plan Growth HDFC Ultra Short to Short Term Fund Direct Growth HDFC Focused Fund Direct Growth HDFC Floating Interest Rates Fund Direct Plan Growth HDFC Balanced Advantage Fund Direct Growth HDFC Dynamic Term Fund Direct Plan Growth HDFC Medium Term Fund Direct Growth HDFC Medium to Long Term Fund Direct Growth HDFC Infrastructure Fund Direct Growth HDFC Corporate Bond Fund Direct Plan Growth HDFC Conservative Hybrid Fund Direct Growth HDFC Mid Cap Fund Direct Growth HDFC Equity Savings Direct Plan Growth HDFC Multi Asset Allocation Fund Direct Growth HDFC Aggressive Hybrid Fund Direct Plan Growth HDFC Short Term Fund Direct Plan Growth HDFC ELSS Tax Saver Fund Direct Plan Growth HDFC Large Cap Fund Direct Growth H SIF Hybrid Long Short Fund Direct Growth H SIF Equity Ex Top 100 Long Short Fund Direct Growth HDFC Credit Risk Fund Direct Growth HDFC Banking and PSU Debt Fund Direct Growth HDFC Arbitrage Fund Direct Growth HDFC Large & Mid Cap Fund Direct Growth HDFC Small Cap Fund Direct Growth HDFC Ultra Short Term Fund Direct Growth HDFC Liquid Direct Plan Growth HDFC Money Market Fund Direct Growth HDFC Retirement Fund Equity Plan Direct Growth HDFC Retirement Fund Hybrid Equity Plan Direct Growth HDFC Retirement Fund Hybrid Debt Plan Direct Growth HDFC Dividend Yield Fund Direct Growth HDFC Housing Opportunities Fund Direct Growth HDFC Banking & Financial Services Fund Direct Growth HDFC Multi Cap Fund Direct Growth HDFC Business Cycle Fund Direct Growth HDFC Long Term Fund Direct Growth HDFC MNC Fund Direct Growth HDFC Defence Fund Direct Growth HDFC Consumption Fund Direct Growth HDFC Transportation and Logistics Fund Direct Growth HDFC Technology Fund Direct Growth HDFC Pharma And Healthcare Fund Direct Growth HDFC Manufacturing Fund Direct Growth HDFC Children's Fund Direct Plan HDFC Innovation Fund Direct Growth",
     "minimum_investments_section": "Min. for 1st investment -- Min. for 2nd investment -- Min. for SIP ₹100",
     "returns_and_rankings_section": "",
-    "meta_description": "HDFC Defence Fund Direct Growth is Thematic Equity mutual fund with risk-reward rating of null/10. It has track record of 3 years, with three year return of 31.6. Risk is Very High",
+    "meta_description": "HDFC Defence Fund Direct Growth is Thematic Equity mutual fund with risk-reward rating of null/10. It has track record of 3 years, with three year return of 31.36. Risk is Very High",
     "category_helper_text": "Invests in stocks as per Contrarian investment strategy",
     "blocked_reason": "The fund house has blocked one-time investments in this fund. You can explore similar funds from the ‘Peer Comparison’ section.",
     "brochure_link": null,
@@ -1177,7 +1177,7 @@
     "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
     "phone": "022 – 66316333",
     "aum": 933671.13933074,
-    "launch_date": "1999-12-09T18:30:00.945Z",
+    "launch_date": "1999-12-09T18:30:00.583Z",
     "email": "shareholders.relations@hdfcfund.com",
     "rank": "2",
     "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of ₹2,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -1246,6 +1246,13 @@
       "tags": null
     },
     "historic_fund_expense": [
+      {
+        "expense_ratio": 0.89,
+        "base_expense_ratio": 0.7,
+        "as_on_date": "2026-12-08T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
       {
         "expense_ratio": 0.89,
         "base_expense_ratio": 0.7,
@@ -1404,13 +1411,6 @@
         "expense_ratio": 0.89,
         "base_expense_ratio": 0.71,
         "as_on_date": "2026-11-15T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.89,
-        "base_expense_ratio": 0.71,
-        "as_on_date": "2026-11-14T00:00:00",
         "frequency": null,
         "turn_over_ratio": null
       }
