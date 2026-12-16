@@ -3,7 +3,7 @@
   "scheme_name": "HDFC Banking and PSU Debt Fund Direct Growth",
   "fund_name": "HDFC Banking and PSU Debt Fund",
   "groww_url": "https://groww.in/mutual-funds/hdfc-banking-and-psu-debt-fund-direct-growth",
-  "scraped_at": "2026-12-15T23:36:24.887475+00:00",
+  "scraped_at": "2026-12-16T14:43:26.138727+00:00",
   "category": "Debt",
   "sub_category": "Banking and PSU Debt",
   "super_category": "HDFC Banking and PSU Debt Fund",
@@ -1508,13 +1508,13 @@
       "risk_rating": null,
       "risk": null,
       "return_since_created": 156.21,
-      "cat_return3m": 0.89,
-      "cat_return6m": 2.33,
-      "cat_return1y": 4.73,
-      "cat_return3y": 149.83,
-      "cat_return5y": 35.89,
-      "cat_return10y": 91.44,
-      "cat_return_since_launch": 1258.38,
+      "cat_return3m": 0.99,
+      "cat_return6m": 2.23,
+      "cat_return1y": 4.77,
+      "cat_return3y": 149.71,
+      "cat_return5y": 35.9,
+      "cat_return10y": 91.64,
+      "cat_return_since_launch": 1258.66,
       "rank3m": null,
       "rank6m": null,
       "rank1yr": null,
@@ -1685,13 +1685,20 @@
         "type": "RANK_WITHIN_CATEGORY",
         "stat_1y": 17,
         "stat_3y": 14,
-        "stat_5y": 11,
+        "stat_5y": 12,
         "stat_all": null,
         "title": "Rank Within Category"
       }
     ],
     "portfolio_turnover": null,
     "historic_fund_expense": [
+      {
+        "expense_ratio": 0.35,
+        "base_expense_ratio": 0.3,
+        "as_on_date": "2026-12-14T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
       {
         "expense_ratio": 0.35,
         "base_expense_ratio": 0.3,
@@ -1766,13 +1773,6 @@
         "expense_ratio": 0.35,
         "base_expense_ratio": 0.3,
         "as_on_date": "2026-12-03T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.35,
-        "base_expense_ratio": 0.3,
-        "as_on_date": "2026-12-02T00:00:00",
         "frequency": null,
         "turn_over_ratio": null
       }
@@ -1869,7 +1869,7 @@
     "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
     "phone": "022 – 66316333",
     "aum": 1001290.28480258,
-    "launch_date": "1999-12-09T18:30:00.931Z",
+    "launch_date": "1999-12-09T18:30:00.132Z",
     "email": "shareholders.relations@hdfcfund.com",
     "rank": "2",
     "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of ₹2,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -1954,6 +1954,13 @@
       "tags": null
     },
     "historic_fund_expense": [
+      {
+        "expense_ratio": 0.35,
+        "base_expense_ratio": 0.3,
+        "as_on_date": "2026-12-14T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
       {
         "expense_ratio": 0.35,
         "base_expense_ratio": 0.3,
@@ -2112,13 +2119,6 @@
         "expense_ratio": 0.35,
         "base_expense_ratio": 0.3,
         "as_on_date": "2026-11-21T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.35,
-        "base_expense_ratio": 0.3,
-        "as_on_date": "2026-11-20T00:00:00",
         "frequency": null,
         "turn_over_ratio": null
       }

@@ -3,7 +3,7 @@
   "scheme_name": "HDFC Flexi Cap Direct Plan Growth",
   "fund_name": "HDFC Flexi Cap Fund",
   "groww_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
-  "scraped_at": "2026-12-15T23:36:22.869642+00:00",
+  "scraped_at": "2026-12-16T14:43:24.565399+00:00",
   "category": "Equity",
   "sub_category": "Flexi Cap",
   "super_category": "HDFC Flexi Cap Fund",
@@ -1489,13 +1489,13 @@
       "risk_rating": null,
       "risk": null,
       "return_since_created": 734.98,
-      "cat_return3m": 5.37,
-      "cat_return6m": 10.14,
-      "cat_return1y": 7.37,
-      "cat_return3y": 39.06,
-      "cat_return5y": 78.5,
-      "cat_return10y": 300.74,
-      "cat_return_since_launch": 192.32,
+      "cat_return3m": 7.42,
+      "cat_return6m": 8.6,
+      "cat_return1y": 7.28,
+      "cat_return3y": 38.05,
+      "cat_return5y": 79.39,
+      "cat_return10y": 301.03,
+      "cat_return_since_launch": 192.23,
       "rank3m": null,
       "rank6m": null,
       "rank1yr": null,
@@ -1664,8 +1664,8 @@
       },
       {
         "type": "RANK_WITHIN_CATEGORY",
-        "stat_1y": 25,
-        "stat_3y": 8,
+        "stat_1y": 21,
+        "stat_3y": 6,
         "stat_5y": 1,
         "stat_all": null,
         "title": "Rank Within Category"
@@ -1779,11 +1779,11 @@
   "faq_content": [
     {
       "question": "c_return_analysis",
-      "answer": "3Y annualised returns lower than category average by 0.34%"
+      "answer": "3Y annualised returns lower than category average by 0.64%"
     },
     {
       "question": "expense_analysis",
-      "answer": "Lower expense ratio: 0.74%"
+      "answer": "Lower expense ratio: 0.73%"
     },
     {
       "question": "p_return_analysis",
@@ -1839,7 +1839,7 @@
     "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
     "phone": "022 – 66316333",
     "aum": 1001290.28480258,
-    "launch_date": "1999-12-09T18:30:00.286Z",
+    "launch_date": "1999-12-09T18:30:00.344Z",
     "email": "shareholders.relations@hdfcfund.com",
     "rank": "2",
     "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of ₹2,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -1869,7 +1869,7 @@
         "scheme_code": "118955",
         "analysis_type": "CONS",
         "analysis_subject": "c_return_analysis",
-        "analysis_desc": "3Y annualised returns lower than category average by 0.34%",
+        "analysis_desc": "3Y annualised returns lower than category average by 0.64%",
         "analysis_data": "c_return_analysis",
         "rating": null
       },
@@ -1877,8 +1877,8 @@
         "scheme_code": "118955",
         "analysis_type": "PROS",
         "analysis_subject": "expense_analysis",
-        "analysis_desc": "Lower expense ratio: 0.74%",
-        "analysis_data": "0.74",
+        "analysis_desc": "Lower expense ratio: 0.73%",
+        "analysis_data": "0.73",
         "rating": null
       },
       {
@@ -2213,7 +2213,7 @@
         "scheme_type": "Growth",
         "logo_url": "https://assets-netstorage.groww.in/mf-assets/logos/hdfc_groww.png",
         "groww_scheme_code": "INF179K01UT0",
-        "expense_ratio": "0.74",
+        "expense_ratio": "0.73",
         "base_expense_ratio": "0.55",
         "swp_frequencies": null,
         "tag": null,
@@ -2231,13 +2231,13 @@
         "sub_sub_category": "",
         "aum": 3597.87,
         "mean_return": 17.66,
-        "return3y": 14.85,
-        "return1y": 14.52,
-        "return5y": 16.33,
-        "return1m": 0.55,
-        "return3m": 2.62,
-        "return6m": 10.31,
-        "return_since_created": 25.56,
+        "return3y": 14.46,
+        "return1y": 14.33,
+        "return5y": 16.46,
+        "return1m": 0.42,
+        "return3m": 4.74,
+        "return6m": 8.13,
+        "return_since_created": 25.53,
         "min_investment": 5000,
         "groww_rating": 5,
         "risk_rating": null,
