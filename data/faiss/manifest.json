@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-16T14:43:53.105908+00:00",
+  "built_at": "2026-12-17T10:17:16.166326+00:00",
   "scheme_count": 21,
-  "chunk_count": 553,
+  "chunk_count": 552,
   "embedding_model": "all-MiniLM-L6-v2",
   "embedding_dimension": 384,
   "index_type": "IndexFlatIP",
