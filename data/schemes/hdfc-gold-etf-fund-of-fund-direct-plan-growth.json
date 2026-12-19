@@ -3,7 +3,7 @@
   "scheme_name": "HDFC Gold ETF Fund of Fund Direct Plan Growth",
   "fund_name": "HDFC Gold ETF Fund",
   "groww_url": "https://groww.in/mutual-funds/hdfc-gold-etf-fund-of-fund-direct-plan-growth",
-  "scraped_at": "2026-12-18T09:56:50.300267+00:00",
+  "scraped_at": "2026-12-19T09:32:00.593362+00:00",
   "category": "Commodities",
   "sub_category": "Gold",
   "super_category": "HDFC Gold ETF Fund",
@@ -11,8 +11,8 @@
   "plan_type": "Direct",
   "description": "The Scheme seeks to generate capital appreciation by investing in units of HDFC Gold Exchange Traded Fund.",
   "fund_objective": "The Scheme seeks to generate capital appreciation by investing in units of HDFC Gold Exchange Traded Fund.",
-  "nav": 38.8686,
-  "nav_date": "17-Dec-2026",
+  "nav": 38.613,
+  "nav_date": "18-Dec-2026",
   "aum": 10098.54,
   "expense_ratio": 0.2,
   "exit_load": "Exit load of 1%, if redeemed within 15 days.",
@@ -454,19 +454,19 @@
   "historical_returns": {
     "simple_return": {
       "scheme_code": "119132",
-      "return1d": 0.73,
-      "return1w": -2.23,
-      "return1m": -6.19,
-      "return3m": -17.22,
-      "return6m": -16.72,
-      "return9m": -19.65,
-      "return1y": -6.27,
-      "return2y": 60.19,
-      "return3y": 94.69,
-      "return4y": 123.1,
-      "return5y": 144.42,
-      "return7y": 209.84,
-      "return10y": 313.03,
+      "return1d": -0.66,
+      "return1w": -1.95,
+      "return1m": -4.82,
+      "return3m": -19,
+      "return6m": -16.12,
+      "return9m": -19.92,
+      "return1y": -6.95,
+      "return2y": 58.94,
+      "return3y": 94.6,
+      "return4y": 121.63,
+      "return5y": 142.81,
+      "return7y": 207.43,
+      "return10y": 310.31,
       "return_default": null,
       "mean_return": null,
       "sharpe_ratio": null,
@@ -474,14 +474,14 @@
       "standard_deviation": null,
       "risk_rating": null,
       "risk": null,
-      "return_since_created": 251.48,
-      "cat_return3m": -16.89,
-      "cat_return6m": -16.51,
-      "cat_return1y": -6.1,
-      "cat_return3y": 94.91,
-      "cat_return5y": 144.1,
-      "cat_return10y": 312.1,
-      "cat_return_since_launch": 136.53,
+      "return_since_created": 249.17,
+      "cat_return3m": -18.72,
+      "cat_return6m": -15.94,
+      "cat_return1y": -6.71,
+      "cat_return3y": 94.71,
+      "cat_return5y": 142.43,
+      "cat_return10y": 309.3,
+      "cat_return_since_launch": 134.97,
       "rank3m": null,
       "rank6m": null,
       "rank1yr": null,
@@ -573,12 +573,12 @@
     "return_stats": [
       {
         "scheme_code": "119132",
-        "return1d": 0.73,
-        "return1w": -2.23,
-        "return1m": -6.19,
-        "return3m": -17.22,
-        "return6m": -16.72,
-        "return9m": -19.65,
+        "return1d": -0.66,
+        "return1w": -1.95,
+        "return1m": -4.82,
+        "return3m": -19,
+        "return6m": -16.12,
+        "return9m": -19.92,
         "return1y": -6.27,
         "return2y": 26.56,
         "return3y": 24.79,
@@ -634,9 +634,9 @@
     "stats": [
       {
         "type": "FUND_RETURN",
-        "stat_1y": -6.27,
-        "stat_3y": 24.79,
-        "stat_5y": 19.56,
+        "stat_1y": -6.95,
+        "stat_3y": 24.82,
+        "stat_5y": 19.39,
         "stat_all": 10.83,
         "title": "Fund Returns"
       },
@@ -650,15 +650,22 @@
       },
       {
         "type": "RANK_WITHIN_CATEGORY",
-        "stat_1y": 17,
+        "stat_1y": 15,
         "stat_3y": 9,
-        "stat_5y": 7,
+        "stat_5y": 5,
         "stat_all": null,
         "title": "Rank Within Category"
       }
     ],
     "portfolio_turnover": 1.0,
     "historic_fund_expense": [
+      {
+        "expense_ratio": 0.2,
+        "base_expense_ratio": 0.17,
+        "as_on_date": "2026-12-17T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
       {
         "expense_ratio": 0.2,
         "base_expense_ratio": 0.17,
@@ -733,13 +740,6 @@
         "expense_ratio": 0.2,
         "base_expense_ratio": 0.17,
         "as_on_date": "2026-12-06T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.2,
-        "base_expense_ratio": 0.17,
-        "as_on_date": "2026-12-05T00:00:00",
         "frequency": null,
         "turn_over_ratio": null
       }
@@ -856,7 +856,7 @@
     "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
     "phone": "022 – 66316333",
     "aum": 1001290.28480258,
-    "launch_date": "1999-12-09T18:30:00.918Z",
+    "launch_date": "1999-12-09T18:30:00.150Z",
     "email": "shareholders.relations@hdfcfund.com",
     "rank": "2",
     "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of ₹2,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -925,6 +925,13 @@
       "tags": null
     },
     "historic_fund_expense": [
+      {
+        "expense_ratio": 0.2,
+        "base_expense_ratio": 0.17,
+        "as_on_date": "2026-12-17T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
       {
         "expense_ratio": 0.2,
         "base_expense_ratio": 0.17,
@@ -1083,13 +1090,6 @@
         "expense_ratio": 0.2,
         "base_expense_ratio": 0.17,
         "as_on_date": "2026-11-24T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 0.2,
-        "base_expense_ratio": 0.17,
-        "as_on_date": "2026-11-23T00:00:00",
         "frequency": null,
         "turn_over_ratio": null
       }
