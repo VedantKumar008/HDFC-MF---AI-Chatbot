@@ -3,7 +3,7 @@
   "scheme_name": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
   "fund_name": "HDFC ELSS - Tax Saver Fund",
   "groww_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
-  "scraped_at": "2026-12-25T10:56:00.336226+00:00",
+  "scraped_at": "2026-12-26T10:28:06.328315+00:00",
   "category": "Equity",
   "sub_category": "ELSS",
   "super_category": "HDFC ELSS - Tax Saver Fund",
@@ -1128,13 +1128,13 @@
         "risk_rating": null,
         "risk": "Very High",
         "return_since_created": 14.13,
-        "cat_return3m": 6.1,
-        "cat_return6m": 6.44,
-        "cat_return1y": 5.61,
-        "cat_return3y": 10.09,
-        "cat_return5y": 12.45,
-        "cat_return10y": 14.79,
-        "cat_return_since_launch": 17.34,
+        "cat_return3m": 5.56,
+        "cat_return6m": 4.39,
+        "cat_return1y": 2.4,
+        "cat_return3y": 9.62,
+        "cat_return5y": 12.07,
+        "cat_return10y": 14.86,
+        "cat_return_since_launch": 17.21,
         "rank3m": 5,
         "rank6m": 9,
         "rank1yr": 29,
@@ -1196,6 +1196,27 @@
       {
         "expense_ratio": 1.18,
         "base_expense_ratio": 0.96,
+        "as_on_date": "2026-12-24T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.18,
+        "base_expense_ratio": 0.96,
+        "as_on_date": "2026-12-23T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.18,
+        "base_expense_ratio": 0.96,
+        "as_on_date": "2026-12-22T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.18,
+        "base_expense_ratio": 0.96,
         "as_on_date": "2026-12-21T00:00:00",
         "frequency": null,
         "turn_over_ratio": null
@@ -1253,27 +1274,6 @@
         "expense_ratio": 1.18,
         "base_expense_ratio": 0.96,
         "as_on_date": "2026-12-13T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 1.18,
-        "base_expense_ratio": 0.96,
-        "as_on_date": "2026-12-12T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 1.18,
-        "base_expense_ratio": 0.96,
-        "as_on_date": "2026-12-11T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 1.18,
-        "base_expense_ratio": 0.96,
-        "as_on_date": "2026-12-10T00:00:00",
         "frequency": null,
         "turn_over_ratio": null
       }
@@ -1381,7 +1381,7 @@
     "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
     "phone": "022 – 66316333",
     "aum": 1001290.28480258,
-    "launch_date": "1999-12-09T18:30:00.772Z",
+    "launch_date": "1999-12-09T18:30:00.938Z",
     "email": "shareholders.relations@hdfcfund.com",
     "rank": "2",
     "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of ₹2,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -1474,6 +1474,27 @@
       "tags": null
     },
     "historic_fund_expense": [
+      {
+        "expense_ratio": 1.18,
+        "base_expense_ratio": 0.96,
+        "as_on_date": "2026-12-24T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.18,
+        "base_expense_ratio": 0.96,
+        "as_on_date": "2026-12-23T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
+      {
+        "expense_ratio": 1.18,
+        "base_expense_ratio": 0.96,
+        "as_on_date": "2026-12-22T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
       {
         "expense_ratio": 1.18,
         "base_expense_ratio": 0.96,
@@ -1618,27 +1639,6 @@
         "expense_ratio": 1.18,
         "base_expense_ratio": 0.96,
         "as_on_date": "2026-12-01T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 1.18,
-        "base_expense_ratio": 0.96,
-        "as_on_date": "2026-11-30T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 1.18,
-        "base_expense_ratio": 0.96,
-        "as_on_date": "2026-11-29T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 1.18,
-        "base_expense_ratio": 0.96,
-        "as_on_date": "2026-11-28T00:00:00",
         "frequency": null,
         "turn_over_ratio": null
       }

@@ -3,7 +3,7 @@
   "scheme_name": "HDFC Conservative Hybrid Fund Direct Growth",
   "fund_name": "HDFC Conservative Hybrid Fund",
   "groww_url": "https://groww.in/mutual-funds/hdfc-monthly-i-come-plan-long-term-plan-direct-growth",
-  "scraped_at": "2026-12-25T10:56:17.116749+00:00",
+  "scraped_at": "2026-12-26T10:28:23.146841+00:00",
   "category": "Hybrid",
   "sub_category": "Conservative Hybrid",
   "super_category": "HDFC Conservative Hybrid Fund",
@@ -1853,12 +1853,12 @@
       "risk_rating": null,
       "risk": null,
       "return_since_created": 243.19,
-      "cat_return3m": 16.41,
-      "cat_return6m": 15.89,
-      "cat_return1y": 19.24,
-      "cat_return3y": 23.52,
-      "cat_return5y": 46.17,
-      "cat_return10y": 116.17,
+      "cat_return3m": 16.42,
+      "cat_return6m": 15.9,
+      "cat_return1y": 19.25,
+      "cat_return3y": 23.54,
+      "cat_return5y": 46.19,
+      "cat_return10y": 116.2,
       "cat_return_since_launch": 107.29,
       "rank3m": null,
       "rank6m": null,
@@ -1972,16 +1972,16 @@
         "risk_rating": null,
         "risk": "High",
         "return_since_created": 9.22,
-        "cat_return3m": 1.99,
-        "cat_return6m": 2.64,
-        "cat_return1y": 3.39,
-        "cat_return3y": 7.49,
-        "cat_return5y": 7.85,
-        "cat_return10y": 8.24,
-        "cat_return_since_launch": 8.99,
+        "cat_return3m": 1.84,
+        "cat_return6m": 1.96,
+        "cat_return1y": 2.49,
+        "cat_return3y": 7.34,
+        "cat_return5y": 7.79,
+        "cat_return10y": 8.26,
+        "cat_return_since_launch": 8.94,
         "rank3m": 10,
-        "rank6m": 22,
-        "rank1yr": 22,
+        "rank6m": 23,
+        "rank1yr": 23,
         "rank3yr": 20,
         "rank5yr": 12,
         "rank10yr": 9,
@@ -2028,8 +2028,8 @@
       },
       {
         "type": "RANK_WITHIN_CATEGORY",
-        "stat_1y": 23,
-        "stat_3y": 21,
+        "stat_1y": 22,
+        "stat_3y": 20,
         "stat_5y": 12,
         "stat_all": null,
         "title": "Rank Within Category"
@@ -2037,6 +2037,13 @@
     ],
     "portfolio_turnover": 43.0,
     "historic_fund_expense": [
+      {
+        "expense_ratio": 1.23,
+        "base_expense_ratio": 1.03,
+        "as_on_date": "2026-12-24T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
       {
         "expense_ratio": 1.23,
         "base_expense_ratio": 1.03,
@@ -2111,13 +2118,6 @@
         "expense_ratio": 1.2,
         "base_expense_ratio": 1,
         "as_on_date": "2026-12-13T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 1.2,
-        "base_expense_ratio": 1,
-        "as_on_date": "2026-12-12T00:00:00",
         "frequency": null,
         "turn_over_ratio": null
       }
@@ -2227,7 +2227,7 @@
     "address": "\"HDFC House\", 2nd Floor, H. T. Parekh Marg, 165-166, BackbayReclamation, Churchgate Mumbai 400020",
     "phone": "022 – 66316333",
     "aum": 1001290.28480258,
-    "launch_date": "1999-12-09T18:30:00.609Z",
+    "launch_date": "1999-12-09T18:30:00.283Z",
     "email": "shareholders.relations@hdfcfund.com",
     "rank": "2",
     "description": "HDFC Mutual Fund started their mutual fund on 30/06/2000 and its managing total assets of ₹2,70,046 Cr. Its ranked at 2 as per total assets at end of 30th Sep 2017.",
@@ -2296,6 +2296,13 @@
       "tags": null
     },
     "historic_fund_expense": [
+      {
+        "expense_ratio": 1.23,
+        "base_expense_ratio": 1.03,
+        "as_on_date": "2026-12-24T00:00:00",
+        "frequency": null,
+        "turn_over_ratio": null
+      },
       {
         "expense_ratio": 1.23,
         "base_expense_ratio": 1.03,
@@ -2454,13 +2461,6 @@
         "expense_ratio": 1.2,
         "base_expense_ratio": 1,
         "as_on_date": "2026-12-01T00:00:00",
-        "frequency": null,
-        "turn_over_ratio": null
-      },
-      {
-        "expense_ratio": 1.18,
-        "base_expense_ratio": 1,
-        "as_on_date": "2026-11-30T00:00:00",
         "frequency": null,
         "turn_over_ratio": null
       }
